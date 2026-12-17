@@ -488,7 +488,7 @@ The number of words that differ between the SARIF 2.1.0 and the SARIF 2.2 text o
 </dd>
 </dl>
 <h1 id="overview">2. Overview <a id='overview'></a></h1>
-<p>SARIF 2.2 keeps the object model of SARIF 2.1.0: every object, property, and value of SARIF 2.1.0 remains, and no element of the schemas is removed. A SARIF 2.1.0 log differs from a SARIF 2.2 log in its <code>version</code> and <code>$schema</code> values; beyond these, SARIF 2.2 adds. The main changes are:</p>
+<p>SARIF 2.2 keeps the object model of SARIF 2.1.0: every object, property, and value of SARIF 2.1.0 remains, and no element of the schemas is removed. A SARIF 2.1.0 log differs from a SARIF 2.2 log in its <code>version</code> and <code>$schema</code> values; beyond these, SARIF 2.2 only adds properties and values. The main changes are:</p>
 <ul>
 <li><strong>Severity and confidence.</strong> Results and rules can state a <code>securitySeverity</code> and a <code>precision</code>, numbers from 0.0 to 100.0; a result inherits both from its rule.</li>
 <li><strong>Suppressions with a reason.</strong> A suppression can name the kind of its justification through <code>justificationType</code>.</li>
@@ -664,7 +664,8 @@ class="uri">https://docs.oasis-open.org/csaf/whats-new-csaf/v2.1/whats-new-csaf-
 <p>Revision tracking is publicly available in the version control system at <a href="https://github.com/oasis-tcs/sarif-spec/commits/main" class="uri">https://github.com/oasis-tcs/sarif-spec/commits/main</a>.</p>
 <h1 id="change-tables">Appendix D. Change Tables <a id='change-tables'></a></h1>
 <p>The tables in this appendix compare the JSON schemas and the prose of SARIF 2.1.0 Errata 01 [<a href="#SARIF-v2.1.0">SARIF-v2.1.0</a>] and SARIF 2.2 [<a href="#SARIF-v2.2">SARIF-v2.2</a>] element by element and section by section. A schema element is named by its path; a definition by <code>$['$defs']</code> followed by its name, also where
-SARIF 2.1.0 calls the definitions <code>definitions</code>. An element defined through a reference to a definition is not repeated below it: the changes of the definition apply. Titles and descriptions of elements are not compared.</p>
+SARIF 2.1.0 calls the definitions <code>definitions</code>. An element defined through a reference to a definition is not repeated below it: the changes of the definition apply. Titles and descriptions of elements are not compared. The schema tables list what the schemas allow: values that only the prose defines, such as the new well-known
+kinds of <code>threadFlowLocation.kinds</code>, the new sample <code>sourceLanguage</code> values, and <code>bytes</code> for <code>run.columnKind</code>, are listed in <a href="#new-values">3.2</a>.</p>
 <h2 id="sarif-schema-changes">D.1 SARIF Schema <a id='sarif-schema-changes'></a></h2>
 <p>The schema dialect changes: <code>http://json-schema.org/draft-04/schema#</code> -&gt; <code>https://json-schema.org/draft/2020-12/schema</code>.</p>
 <h3 id="new-sarif-elements">D.1.1 New Elements <a id='new-sarif-elements'></a></h3>
@@ -683,7 +684,7 @@ SARIF 2.1.0 calls the definitions <code>definitions</code>. An element defined t
 </tr>
 <tr>
 <td style="text-align: left;"><code>$['$defs'].language</code></td>
-<td style="text-align: left;">The language of the messages emitted into the log file during this run (expresse</td>
+<td style="text-align: left;">The language of the messages emitted into the log file during this run (expressed as an ISO 639-1 two-letter lowercase culture code) and an optional region (expressed as an ISO 3166-1 two-letter uppercase subculture code associated with a country or region).</td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>$['$defs'].notification.relatedLocations</code></td>
@@ -695,23 +696,23 @@ SARIF 2.1.0 calls the definitions <code>definitions</code>. An element defined t
 </tr>
 <tr>
 <td style="text-align: left;"><code>$['$defs'].reportingDescriptor.precision</code></td>
-<td style="text-align: left;">A number between 0.0 and 100.0 inclusive, representing the tool or tool maintain</td>
+<td style="text-align: left;">A number between 0.0 and 100.0 inclusive, representing the tool or tool maintainer’s confidence that results produced by the rule are true positives.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>$['$defs'].reportingDescriptor.securitySeverity</code></td>
-<td style="text-align: left;">A number between 0.0 and 100.0 inclusive, representing the severity of the class</td>
+<td style="text-align: left;">A number between 0.0 and 100.0 inclusive, representing the severity of the class of vulnerabilities found by results produced by the rule.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>$['$defs'].result.precision</code></td>
-<td style="text-align: left;">A number between 0.0 and 100.0 inclusive, representing the tool or tool maintain</td>
+<td style="text-align: left;">A number between 0.0 and 100.0 inclusive, representing the tool or tool maintainer’s confidence that this result is a true positive.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>$['$defs'].result.securitySeverity</code></td>
-<td style="text-align: left;">A number between 0.0 and 100.0 inclusive, representing the severity of the class</td>
+<td style="text-align: left;">A number between 0.0 and 100.0 inclusive, representing the severity of the class of vulnerabilities found by this result.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>$.guid</code></td>
-<td style="text-align: left;">A stable, unique identifier for the external property file in the form of a GUID</td>
+<td style="text-align: left;">A stable, unique identifier for the external property file in the form of a GUID.</td>
 </tr>
 </tbody>
 </table>

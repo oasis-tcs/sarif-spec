@@ -275,8 +275,8 @@ used in this document:
 SARIF 2.2 keeps the object model of SARIF 2.1.0: every object, property,
 and value of SARIF 2.1.0 remains, and no element of the schemas is
 removed. A SARIF 2.1.0 log differs from a SARIF 2.2 log in its `version`
-and `$schema` values; beyond these, SARIF 2.2 adds. The main changes
-are:
+and `$schema` values; beyond these, SARIF 2.2 only adds properties and
+values. The main changes are:
 
 - #strong[Severity and confidence.] Results and rules can state a
   `securitySeverity` and a `precision`, numbers from 0.0 to 100.0; a
@@ -567,7 +567,11 @@ by section. A schema element is named by its path; a definition by
 `$['$defs']` followed by its name, also where SARIF 2.1.0 calls the
 definitions `definitions`. An element defined through a reference to a
 definition is not repeated below it: the changes of the definition
-apply. Titles and descriptions of elements are not compared.
+apply. Titles and descriptions of elements are not compared. The schema
+tables list what the schemas allow: values that only the prose defines,
+such as the new well-known kinds of `threadFlowLocation.kinds`, the new
+sample `sourceLanguage` values, and `bytes` for `run.columnKind`, are
+listed in #link(<new-values>)[3.2].
 
 #heading(level: 2, numbering: none)[D.1 SARIF Schema]
 <sarif-schema-changes>
@@ -585,22 +589,28 @@ The schema dialect changes: `http://json-schema.org/draft-04/schema#`
     [`$['$defs'].guid`], [A stable, unique identifier for many entities
     in the form of a GUID.],
     [`$['$defs'].language`], [The language of the messages emitted into
-    the log file during this run (expresse],
+    the log file during this run (expressed as an ISO 639-1 two-letter
+    lowercase culture code) and an optional region (expressed as an ISO
+    3166-1 two-letter uppercase subculture code associated with a
+    country or region).],
     [`$['$defs'].notification.relatedLocations`], [A set of locations
     relevant to this notification.],
     [`$['$defs'].notification.relatedLocations[*]`], [see
     `$['$defs'].location`],
     [`$['$defs'].reportingDescriptor.precision`], [A number between 0.0
-    and 100.0 inclusive, representing the tool or tool maintain],
+    and 100.0 inclusive, representing the tool or tool maintainer's
+    confidence that results produced by the rule are true positives.],
     [`$['$defs'].reportingDescriptor.securitySeverity`], [A number
     between 0.0 and 100.0 inclusive, representing the severity of the
-    class],
+    class of vulnerabilities found by results produced by the rule.],
     [`$['$defs'].result.precision`], [A number between 0.0 and 100.0
-    inclusive, representing the tool or tool maintain],
+    inclusive, representing the tool or tool maintainer's confidence
+    that this result is a true positive.],
     [`$['$defs'].result.securitySeverity`], [A number between 0.0 and
-    100.0 inclusive, representing the severity of the class],
+    100.0 inclusive, representing the severity of the class of
+    vulnerabilities found by this result.],
     [`$.guid`], [A stable, unique identifier for the external property
-    file in the form of a GUID],
+    file in the form of a GUID.],
   )]
   , caption: [Elements new in the SARIF Schema of SARIF 2.2.]
   , kind: table

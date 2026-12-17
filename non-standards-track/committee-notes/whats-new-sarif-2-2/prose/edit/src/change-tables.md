@@ -6,6 +6,8 @@ A schema element is named by its path; a definition by `$['$defs']` followed by 
 also where SARIF 2.1.0 calls the definitions `definitions`.
 An element defined through a reference to a definition is not repeated below it: the changes of the definition apply.
 Titles and descriptions of elements are not compared.
+The schema tables list what the schemas allow: values that only the prose defines, such as the new well-known kinds of
+`threadFlowLocation.kinds`, the new sample `sourceLanguage` values, and `bytes` for `run.columnKind`, are listed in [sec](#new-values).
 
 ## D.1 SARIF Schema{#sarif-schema-changes}
 
@@ -16,14 +18,14 @@ The schema dialect changes: `http://json-schema.org/draft-04/schema#` -> `https:
 | Element | Title or Reference |
 |:---|:---|
 | `$['$defs'].guid` | A stable, unique identifier for many entities in the form of a GUID. |
-| `$['$defs'].language` | The language of the messages emitted into the log file during this run (expresse |
+| `$['$defs'].language` | The language of the messages emitted into the log file during this run (expressed as an ISO 639-1 two-letter lowercase culture code) and an optional region (expressed as an ISO 3166-1 two-letter uppercase subculture code associated with a country or region). |
 | `$['$defs'].notification.relatedLocations` | A set of locations relevant to this notification. |
 | `$['$defs'].notification.relatedLocations[*]` | see `$['$defs'].location` |
-| `$['$defs'].reportingDescriptor.precision` | A number between 0.0 and 100.0 inclusive, representing the tool or tool maintain |
-| `$['$defs'].reportingDescriptor.securitySeverity` | A number between 0.0 and 100.0 inclusive, representing the severity of the class |
-| `$['$defs'].result.precision` | A number between 0.0 and 100.0 inclusive, representing the tool or tool maintain |
-| `$['$defs'].result.securitySeverity` | A number between 0.0 and 100.0 inclusive, representing the severity of the class |
-| `$.guid` | A stable, unique identifier for the external property file in the form of a GUID |
+| `$['$defs'].reportingDescriptor.precision` | A number between 0.0 and 100.0 inclusive, representing the tool or tool maintainer's confidence that results produced by the rule are true positives. |
+| `$['$defs'].reportingDescriptor.securitySeverity` | A number between 0.0 and 100.0 inclusive, representing the severity of the class of vulnerabilities found by results produced by the rule. |
+| `$['$defs'].result.precision` | A number between 0.0 and 100.0 inclusive, representing the tool or tool maintainer's confidence that this result is a true positive. |
+| `$['$defs'].result.securitySeverity` | A number between 0.0 and 100.0 inclusive, representing the severity of the class of vulnerabilities found by this result. |
+| `$.guid` | A stable, unique identifier for the external property file in the form of a GUID. |
 
 Table: Elements new in the SARIF Schema of SARIF 2.2.{#tab:new-sarif}
 

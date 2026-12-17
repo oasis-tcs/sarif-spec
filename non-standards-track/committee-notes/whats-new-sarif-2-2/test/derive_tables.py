@@ -101,12 +101,18 @@ def facts(node: dict[str, Any], required: bool) -> dict[str, Any]:
     return found
 
 
+def first_sentence(text: str) -> str:
+    """Return the first sentence of a description, whole and ending in a full stop."""
+    sentence = text.split('. ')[0].strip()
+    return sentence if not sentence or sentence.endswith('.') else sentence + '.'
+
+
 def walk(
     node: dict[str, Any], path: str, required: bool, out: dict[str, dict[str, Any]], titles: dict[str, str]
 ) -> None:
     """Record the facts of a node and its descendants by element path."""
     out[path] = facts(node, required)
-    titles[path] = node.get('title', '') or node.get('description', '').split('. ')[0][:80]
+    titles[path] = node.get('title', '') or first_sentence(node.get('description', ''))
     needed = set(node.get('required', []))
     for name, child in node.get('properties', {}).items():
         walk(child, path + segment(name), name in needed, out, titles)
@@ -436,6 +442,8 @@ def derive() -> tuple[dict[Path, str], list[str]]:
         'also where SARIF 2.1.0 calls the definitions `definitions`.',
         'An element defined through a reference to a definition is not repeated below it: the changes of the definition apply.',
         'Titles and descriptions of elements are not compared.',
+        'The schema tables list what the schemas allow: values that only the prose defines, such as the new well-known kinds of',
+        '`threadFlowLocation.kinds`, the new sample `sourceLanguage` values, and `bytes` for `run.columnKind`, are listed in [sec](#new-values).',
         '',
     ]
     for number, kind in (('D.1', 'sarif'), ('D.2', 'external')):

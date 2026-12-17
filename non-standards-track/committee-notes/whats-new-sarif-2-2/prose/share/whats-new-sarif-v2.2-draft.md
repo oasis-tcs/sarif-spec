@@ -178,7 +178,7 @@ Share of changed words
 # 2. Overview<a id='overview'></a>
 
 SARIF 2.2 keeps the object model of SARIF 2.1.0: every object, property, and value of SARIF 2.1.0 remains, and no element of the schemas is removed.
-A SARIF 2.1.0 log differs from a SARIF 2.2 log in its `version` and `$schema` values; beyond these, SARIF 2.2 adds.
+A SARIF 2.1.0 log differs from a SARIF 2.2 log in its `version` and `$schema` values; beyond these, SARIF 2.2 only adds properties and values.
 The main changes are:
 
 - **Severity and confidence.**
@@ -388,6 +388,8 @@ A schema element is named by its path; a definition by `$['$defs']` followed by 
 also where SARIF 2.1.0 calls the definitions `definitions`.
 An element defined through a reference to a definition is not repeated below it: the changes of the definition apply.
 Titles and descriptions of elements are not compared.
+The schema tables list what the schemas allow: values that only the prose defines, such as the new well-known kinds of
+`threadFlowLocation.kinds`, the new sample `sourceLanguage` values, and `bytes` for `run.columnKind`, are listed in [3.2](#new-values).
 
 ## D.1 SARIF Schema<a id='sarif-schema-changes'></a>
 
@@ -401,14 +403,14 @@ Table 1: Elements new in the SARIF Schema of SARIF 2.2.
 | Element | Title or Reference |
 |:---|:---|
 | `$['$defs'].guid` | A stable, unique identifier for many entities in the form of a GUID. |
-| `$['$defs'].language` | The language of the messages emitted into the log file during this run (expresse |
+| `$['$defs'].language` | The language of the messages emitted into the log file during this run (expressed as an ISO 639-1 two-letter lowercase culture code) and an optional region (expressed as an ISO 3166-1 two-letter uppercase subculture code associated with a country or region). |
 | `$['$defs'].notification.relatedLocations` | A set of locations relevant to this notification. |
 | `$['$defs'].notification.relatedLocations[*]` | see `$['$defs'].location` |
-| `$['$defs'].reportingDescriptor.precision` | A number between 0.0 and 100.0 inclusive, representing the tool or tool maintain |
-| `$['$defs'].reportingDescriptor.securitySeverity` | A number between 0.0 and 100.0 inclusive, representing the severity of the class |
-| `$['$defs'].result.precision` | A number between 0.0 and 100.0 inclusive, representing the tool or tool maintain |
-| `$['$defs'].result.securitySeverity` | A number between 0.0 and 100.0 inclusive, representing the severity of the class |
-| `$.guid` | A stable, unique identifier for the external property file in the form of a GUID |
+| `$['$defs'].reportingDescriptor.precision` | A number between 0.0 and 100.0 inclusive, representing the tool or tool maintainer's confidence that results produced by the rule are true positives. |
+| `$['$defs'].reportingDescriptor.securitySeverity` | A number between 0.0 and 100.0 inclusive, representing the severity of the class of vulnerabilities found by results produced by the rule. |
+| `$['$defs'].result.precision` | A number between 0.0 and 100.0 inclusive, representing the tool or tool maintainer's confidence that this result is a true positive. |
+| `$['$defs'].result.securitySeverity` | A number between 0.0 and 100.0 inclusive, representing the severity of the class of vulnerabilities found by this result. |
+| `$.guid` | A stable, unique identifier for the external property file in the form of a GUID. |
 
 
 ### D.1.2 Changed Elements<a id='changed-sarif-elements'></a>

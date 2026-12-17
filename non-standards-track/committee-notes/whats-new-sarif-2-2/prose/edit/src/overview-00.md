@@ -1,7 +1,7 @@
 # Overview{#overview}
 
 SARIF 2.2 keeps the object model of SARIF 2.1.0: every object, property, and value of SARIF 2.1.0 remains, and no element of the schemas is removed.
-A SARIF 2.1.0 log differs from a SARIF 2.2 log in its `version` and `$schema` values; beyond these, SARIF 2.2 adds.
+A SARIF 2.1.0 log differs from a SARIF 2.2 log in its `version` and `$schema` values; beyond these, SARIF 2.2 only adds properties and values.
 The main changes are:
 
 - **Severity and confidence.**
