@@ -1,0 +1,4581 @@
+{
+ "old": {
+  "source": "sarif-v2.1.0-errata01-complete.html",
+  "sha256": "835a4d043e4415a76668c8f38d5605f4e6f8ac2279dfab7e61c3f06e9228dd1c",
+  "sections": 548
+ },
+ "new": {
+  "source": "sarif-2.2-csd-01-20261009:sarif-2.2/prose/share/sarif-v2.2-draft.md",
+  "sections": 568
+ },
+ "rows": [
+  {
+   "old": "",
+   "old_title": "",
+   "new": "1",
+   "title": "Scope",
+   "words": 168,
+   "changed": 168
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "2",
+   "title": "Definitions and Acronyms",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "2.1",
+   "title": "Definitions",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "2.1.1",
+   "title": "Terms Defined Elsewhere",
+   "words": 86,
+   "changed": 86
+  },
+  {
+   "old": "1.2",
+   "old_title": "Terminology",
+   "new": "2.1.2",
+   "title": "Terms Defined in this Document",
+   "words": 1860,
+   "changed": 223
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "2.2",
+   "title": "Abbreviations and Acronyms",
+   "words": 12,
+   "changed": 12
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "3",
+   "title": "Document Conventions",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "3.1",
+   "title": "Key Words",
+   "words": 68,
+   "changed": 68
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "3.2",
+   "title": "Typographical Conventions",
+   "words": 17,
+   "changed": 17
+  },
+  {
+   "old": "2.2",
+   "old_title": "Format examples",
+   "new": "3.2.1",
+   "title": "Format Examples",
+   "words": 131,
+   "changed": 0
+  },
+  {
+   "old": "2.3",
+   "old_title": "Property notation",
+   "new": "3.2.2",
+   "title": "Property Notation",
+   "words": 74,
+   "changed": 0
+  },
+  {
+   "old": "2.4",
+   "old_title": "Syntax notation",
+   "new": "3.2.3",
+   "title": "Syntax Notation",
+   "words": 84,
+   "changed": 1
+  },
+  {
+   "old": "2.5",
+   "old_title": "Commonly used objects",
+   "new": "3.2.4",
+   "title": "Commonly Used Objects",
+   "words": 192,
+   "changed": 37
+  },
+  {
+   "old": "1",
+   "old_title": "Introduction",
+   "new": "4",
+   "title": "Introduction",
+   "words": 290,
+   "changed": 0
+  },
+  {
+   "old": "1.5",
+   "old_title": "Trademarks",
+   "new": "4.1",
+   "title": "Trademarks",
+   "words": 112,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "4.2",
+   "title": "Changes From the Previous Version (2.1)",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "4.2.1",
+   "title": "File Format Extensions",
+   "words": 312,
+   "changed": 312
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "4.2.2",
+   "title": "Other changes",
+   "words": 81,
+   "changed": 81
+  },
+  {
+   "old": "3",
+   "old_title": "File format",
+   "new": "5",
+   "title": "File Format",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.1",
+   "old_title": "General",
+   "new": "5.1",
+   "title": "General",
+   "words": 217,
+   "changed": 79
+  },
+  {
+   "old": "3.2",
+   "old_title": "SARIF file naming convention",
+   "new": "5.2",
+   "title": "SARIF File Naming Convention",
+   "words": 30,
+   "changed": 0
+  },
+  {
+   "old": "3.3",
+   "old_title": "artifactContent object",
+   "new": "5.3",
+   "title": "`artifactContent` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.3.1",
+   "old_title": "General",
+   "new": "5.3.1",
+   "title": "General",
+   "words": 56,
+   "changed": 0
+  },
+  {
+   "old": "3.3.2",
+   "old_title": "text property",
+   "new": "5.3.2",
+   "title": "`text` Property",
+   "words": 127,
+   "changed": 0
+  },
+  {
+   "old": "3.3.3",
+   "old_title": "binary property",
+   "new": "5.3.3",
+   "title": "`binary` Property",
+   "words": 132,
+   "changed": 0
+  },
+  {
+   "old": "3.3.4",
+   "old_title": "rendered property",
+   "new": "5.3.4",
+   "title": "`rendered` Property",
+   "words": 127,
+   "changed": 1
+  },
+  {
+   "old": "3.4",
+   "old_title": "artifactLocation object",
+   "new": "5.4",
+   "title": "`artifactLocation` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.4.1",
+   "old_title": "General",
+   "new": "5.4.1",
+   "title": "General",
+   "words": 79,
+   "changed": 2
+  },
+  {
+   "old": "3.4.2",
+   "old_title": "Constraints",
+   "new": "5.4.2",
+   "title": "Constraints",
+   "words": 177,
+   "changed": 0
+  },
+  {
+   "old": "3.4.3",
+   "old_title": "uri property",
+   "new": "5.4.3",
+   "title": "`uri` Property",
+   "words": 365,
+   "changed": 0
+  },
+  {
+   "old": "3.4.4",
+   "old_title": "uriBaseId property",
+   "new": "5.4.4",
+   "title": "`uriBaseId` Property",
+   "words": 573,
+   "changed": 1
+  },
+  {
+   "old": "3.4.5",
+   "old_title": "index property",
+   "new": "5.4.5",
+   "title": "`index` Property",
+   "words": 290,
+   "changed": 3
+  },
+  {
+   "old": "3.4.6",
+   "old_title": "description property",
+   "new": "5.4.6",
+   "title": "`description` Property",
+   "words": 105,
+   "changed": 2
+  },
+  {
+   "old": "3.4.7",
+   "old_title": "Guidance on the use of artifactLocation objects",
+   "new": "5.4.7",
+   "title": "Guidance on the Use of `artifactLocation` Objects",
+   "words": 230,
+   "changed": 1
+  },
+  {
+   "old": "3.5",
+   "old_title": "String properties",
+   "new": "5.5",
+   "title": "String Properties",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.5.1",
+   "old_title": "Localizable strings",
+   "new": "5.5.1",
+   "title": "Localizable Strings",
+   "words": 37,
+   "changed": 0
+  },
+  {
+   "old": "3.5.2",
+   "old_title": "Redactable strings",
+   "new": "5.5.2",
+   "title": "Redactable Strings",
+   "words": 82,
+   "changed": 0
+  },
+  {
+   "old": "3.5.3",
+   "old_title": "GUID-valued strings",
+   "new": "5.5.3",
+   "title": "GUID-valued Strings",
+   "words": 238,
+   "changed": 92
+  },
+  {
+   "old": "3.5.4",
+   "old_title": "Hierarchical strings",
+   "new": "5.5.4",
+   "title": "Hierarchical Strings",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.5.4.1",
+   "old_title": "General",
+   "new": "5.5.4.1",
+   "title": "General",
+   "words": 228,
+   "changed": 0
+  },
+  {
+   "old": "3.5.4.2",
+   "old_title": "Versioned hierarchical strings",
+   "new": "5.5.4.2",
+   "title": "Versioned Hierarchical Strings",
+   "words": 240,
+   "changed": 1
+  },
+  {
+   "old": "3.6",
+   "old_title": "Object properties",
+   "new": "5.6",
+   "title": "Object Properties",
+   "words": 60,
+   "changed": 0
+  },
+  {
+   "old": "3.7",
+   "old_title": "Array properties",
+   "new": "5.7",
+   "title": "Array Properties",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.7.1",
+   "old_title": "General",
+   "new": "5.7.1",
+   "title": "General",
+   "words": 27,
+   "changed": 0
+  },
+  {
+   "old": "3.7.2",
+   "old_title": "Default value",
+   "new": "5.7.2",
+   "title": "Default Value",
+   "words": 19,
+   "changed": 0
+  },
+  {
+   "old": "3.7.3",
+   "old_title": "Array properties with unique values",
+   "new": "5.7.3",
+   "title": "Array Properties with Unique Values",
+   "words": 81,
+   "changed": 0
+  },
+  {
+   "old": "3.7.4",
+   "old_title": "Array indices",
+   "new": "5.7.4",
+   "title": "Array Indices",
+   "words": 52,
+   "changed": 0
+  },
+  {
+   "old": "3.8",
+   "old_title": "Property bags",
+   "new": "5.8",
+   "title": "Property Bags",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.8.1",
+   "old_title": "General",
+   "new": "5.8.1",
+   "title": "General",
+   "words": 129,
+   "changed": 0
+  },
+  {
+   "old": "3.8.2",
+   "old_title": "Tags",
+   "new": "5.8.2",
+   "title": "Tags",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.8.2.1",
+   "old_title": "General",
+   "new": "5.8.2.1",
+   "title": "General",
+   "words": 228,
+   "changed": 1
+  },
+  {
+   "old": "3.8.2.2",
+   "old_title": "Tag metadata",
+   "new": "5.8.2.2",
+   "title": "Tag Metadata",
+   "words": 190,
+   "changed": 2
+  },
+  {
+   "old": "3.9",
+   "old_title": "Date/time properties",
+   "new": "5.9",
+   "title": "Date/time Properties",
+   "words": 273,
+   "changed": 4
+  },
+  {
+   "old": "3.10",
+   "old_title": "URI-valued properties",
+   "new": "5.10",
+   "title": "URI-valued Properties",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.10.1",
+   "old_title": "General",
+   "new": "5.10.1",
+   "title": "General",
+   "words": 429,
+   "changed": 0
+  },
+  {
+   "old": "3.10.2",
+   "old_title": "Normalizing file scheme URIs",
+   "new": "5.10.2",
+   "title": "Normalizing File Scheme URIs",
+   "words": 582,
+   "changed": 1
+  },
+  {
+   "old": "3.10.3",
+   "old_title": "URIs that use the sarif scheme",
+   "new": "5.10.3",
+   "title": "URIs That use the SARIF Scheme",
+   "words": 102,
+   "changed": 0
+  },
+  {
+   "old": "3.10.4",
+   "old_title": "Internationalized Resource Identifiers (IRIs)",
+   "new": "5.10.4",
+   "title": "Internationalized Resource Identifiers (IRIs)",
+   "words": 164,
+   "changed": 0
+  },
+  {
+   "old": "3.11",
+   "old_title": "message object",
+   "new": "5.11",
+   "title": "`message` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.11.1",
+   "old_title": "General",
+   "new": "5.11.1",
+   "title": "General",
+   "words": 73,
+   "changed": 0
+  },
+  {
+   "old": "3.11.2",
+   "old_title": "Constraints",
+   "new": "5.11.2",
+   "title": "Constraints",
+   "words": 32,
+   "changed": 0
+  },
+  {
+   "old": "3.11.3",
+   "old_title": "Plain text messages",
+   "new": "5.11.3",
+   "title": "Plain Text Messages",
+   "words": 245,
+   "changed": 2
+  },
+  {
+   "old": "3.11.4",
+   "old_title": "Formatted messages",
+   "new": "5.11.4",
+   "title": "Formatted Messages",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.11.4.1",
+   "old_title": "General",
+   "new": "5.11.4.1",
+   "title": "General",
+   "words": 53,
+   "changed": 0
+  },
+  {
+   "old": "3.11.4.2",
+   "old_title": "Security implications",
+   "new": "5.11.4.2",
+   "title": "Security Implications",
+   "words": 158,
+   "changed": 0
+  },
+  {
+   "old": "3.11.5",
+   "old_title": "Messages with placeholders",
+   "new": "5.11.5",
+   "title": "Messages with Placeholders",
+   "words": 278,
+   "changed": 1
+  },
+  {
+   "old": "3.11.6",
+   "old_title": "Messages with embedded links",
+   "new": "5.11.6",
+   "title": "Messages with Embedded Links",
+   "words": 999,
+   "changed": 214
+  },
+  {
+   "old": "3.11.7",
+   "old_title": "Message string lookup",
+   "new": "5.11.7",
+   "title": "Message String Lookup",
+   "words": 486,
+   "changed": 0
+  },
+  {
+   "old": "3.11.8",
+   "old_title": "text property",
+   "new": "5.11.8",
+   "title": "`text` Property",
+   "words": 23,
+   "changed": 0
+  },
+  {
+   "old": "3.11.9",
+   "old_title": "markdown property",
+   "new": "5.11.9",
+   "title": "`markdown` Property",
+   "words": 86,
+   "changed": 0
+  },
+  {
+   "old": "3.11.10",
+   "old_title": "id property",
+   "new": "5.11.10",
+   "title": "`id` Property",
+   "words": 32,
+   "changed": 0
+  },
+  {
+   "old": "3.11.11",
+   "old_title": "arguments property",
+   "new": "5.11.11",
+   "title": "`arguments` Property",
+   "words": 161,
+   "changed": 0
+  },
+  {
+   "old": "3.12",
+   "old_title": "multiformatMessageString object",
+   "new": "5.12",
+   "title": "`multiformatMessageString` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.12.1",
+   "old_title": "General",
+   "new": "5.12.1",
+   "title": "General",
+   "words": 13,
+   "changed": 0
+  },
+  {
+   "old": "3.12.2",
+   "old_title": "Localizable multiformatMessageStrings",
+   "new": "5.12.2",
+   "title": "Localizable `multiformatMessageStrings`",
+   "words": 38,
+   "changed": 0
+  },
+  {
+   "old": "3.12.3",
+   "old_title": "text property",
+   "new": "5.12.3",
+   "title": "`text` Property",
+   "words": 50,
+   "changed": 4
+  },
+  {
+   "old": "3.12.4",
+   "old_title": "markdown property",
+   "new": "5.12.4",
+   "title": "`markdown` Property",
+   "words": 53,
+   "changed": 0
+  },
+  {
+   "old": "3.13",
+   "old_title": "sarifLog object",
+   "new": "5.13",
+   "title": "`sarifLog` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.13.1",
+   "old_title": "General",
+   "new": "5.13.1",
+   "title": "General",
+   "words": 45,
+   "changed": 3
+  },
+  {
+   "old": "3.13.2",
+   "old_title": "version property",
+   "new": "5.13.2",
+   "title": "`version` Property",
+   "words": 83,
+   "changed": 0
+  },
+  {
+   "old": "3.13.3",
+   "old_title": "$schema property",
+   "new": "5.13.3",
+   "title": "`$schema` Property",
+   "words": 133,
+   "changed": 1
+  },
+  {
+   "old": "3.13.4",
+   "old_title": "runs property",
+   "new": "5.13.4",
+   "title": "`runs` Property",
+   "words": 143,
+   "changed": 0
+  },
+  {
+   "old": "3.13.5",
+   "old_title": "inlineExternalProperties property",
+   "new": "5.13.5",
+   "title": "`inlineExternalProperties` Property",
+   "words": 174,
+   "changed": 6
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "5.13.6",
+   "title": "`guid` Property",
+   "words": 53,
+   "changed": 53
+  },
+  {
+   "old": "3.14",
+   "old_title": "run object",
+   "new": "5.14",
+   "title": "`run` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.14.1",
+   "old_title": "General",
+   "new": "5.14.1",
+   "title": "General",
+   "words": 49,
+   "changed": 1
+  },
+  {
+   "old": "3.14.2",
+   "old_title": "externalPropertyFileReferences property",
+   "new": "5.14.2",
+   "title": "`externalPropertyFileReferences` Property",
+   "words": 35,
+   "changed": 0
+  },
+  {
+   "old": "3.14.3",
+   "old_title": "automationDetails property",
+   "new": "5.14.3",
+   "title": "`automationDetails` Property",
+   "words": 28,
+   "changed": 0
+  },
+  {
+   "old": "3.14.4",
+   "old_title": "runAggregates property",
+   "new": "5.14.4",
+   "title": "`runAggregates` Property",
+   "words": 46,
+   "changed": 0
+  },
+  {
+   "old": "3.14.5",
+   "old_title": "baselineGuid property",
+   "new": "5.14.5",
+   "title": "`baselineGuid` Property",
+   "words": 73,
+   "changed": 0
+  },
+  {
+   "old": "3.14.6",
+   "old_title": "tool property",
+   "new": "5.14.6",
+   "title": "`tool` Property",
+   "words": 26,
+   "changed": 0
+  },
+  {
+   "old": "3.14.7",
+   "old_title": "language",
+   "new": "5.14.7",
+   "title": "`language` Property",
+   "words": 78,
+   "changed": 0
+  },
+  {
+   "old": "3.14.8",
+   "old_title": "taxonomies property",
+   "new": "5.14.8",
+   "title": "`taxonomies` Property",
+   "words": 51,
+   "changed": 0
+  },
+  {
+   "old": "3.14.9",
+   "old_title": "translations property",
+   "new": "5.14.9",
+   "title": "`translations` Property",
+   "words": 36,
+   "changed": 0
+  },
+  {
+   "old": "3.14.10",
+   "old_title": "policies property",
+   "new": "5.14.10",
+   "title": "`policies` Property",
+   "words": 36,
+   "changed": 0
+  },
+  {
+   "old": "3.14.11",
+   "old_title": "invocations property",
+   "new": "5.14.11",
+   "title": "`invocations` Property",
+   "words": 140,
+   "changed": 0
+  },
+  {
+   "old": "3.14.12",
+   "old_title": "conversion property",
+   "new": "5.14.12",
+   "title": "`conversion` Property",
+   "words": 50,
+   "changed": 0
+  },
+  {
+   "old": "3.14.13",
+   "old_title": "versionControlProvenance property",
+   "new": "5.14.13",
+   "title": "`versionControlProvenance` Property",
+   "words": 196,
+   "changed": 2
+  },
+  {
+   "old": "3.14.14",
+   "old_title": "originalUriBaseIds property",
+   "new": "5.14.14",
+   "title": "`originalUriBaseIds` Property",
+   "words": 825,
+   "changed": 5
+  },
+  {
+   "old": "3.14.15",
+   "old_title": "artifacts property",
+   "new": "5.14.15",
+   "title": "`artifacts` Property",
+   "words": 255,
+   "changed": 1
+  },
+  {
+   "old": "3.14.16",
+   "old_title": "specialLocations property",
+   "new": "5.14.16",
+   "title": "`specialLocations` Property",
+   "words": 27,
+   "changed": 0
+  },
+  {
+   "old": "3.14.17",
+   "old_title": "logicalLocations property",
+   "new": "5.14.17",
+   "title": "`logicalLocations` Property",
+   "words": 284,
+   "changed": 2
+  },
+  {
+   "old": "3.14.18",
+   "old_title": "addresses property",
+   "new": "5.14.18",
+   "title": "`addresses` Property",
+   "words": 126,
+   "changed": 0
+  },
+  {
+   "old": "3.14.19",
+   "old_title": "threadFlowLocations property",
+   "new": "5.14.19",
+   "title": "`threadFlowLocations` Property",
+   "words": 112,
+   "changed": 0
+  },
+  {
+   "old": "3.14.20",
+   "old_title": "graphs property",
+   "new": "5.14.20",
+   "title": "`graphs` Property",
+   "words": 92,
+   "changed": 0
+  },
+  {
+   "old": "3.14.21",
+   "old_title": "webRequests property",
+   "new": "5.14.21",
+   "title": "`webRequests` Property",
+   "words": 51,
+   "changed": 0
+  },
+  {
+   "old": "3.14.22",
+   "old_title": "webResponses property",
+   "new": "5.14.22",
+   "title": "`webResponses` Property",
+   "words": 51,
+   "changed": 0
+  },
+  {
+   "old": "3.14.23",
+   "old_title": "results property",
+   "new": "5.14.23",
+   "title": "`results` Property",
+   "words": 223,
+   "changed": 0
+  },
+  {
+   "old": "3.14.24",
+   "old_title": "defaultEncoding property",
+   "new": "5.14.24",
+   "title": "`defaultEncoding` Property",
+   "words": 105,
+   "changed": 0
+  },
+  {
+   "old": "3.14.25",
+   "old_title": "defaultSourceLanguage property",
+   "new": "5.14.25",
+   "title": "`defaultSourceLanguage` Property",
+   "words": 144,
+   "changed": 0
+  },
+  {
+   "old": "3.14.26",
+   "old_title": "newlineSequences property",
+   "new": "5.14.26",
+   "title": "`newlineSequences` Property",
+   "words": 262,
+   "changed": 1
+  },
+  {
+   "old": "3.14.27",
+   "old_title": "columnKind property",
+   "new": "5.14.27",
+   "title": "`columnKind` Property",
+   "words": 246,
+   "changed": 56
+  },
+  {
+   "old": "3.14.28",
+   "old_title": "redactionTokens property",
+   "new": "5.14.28",
+   "title": "`redactionTokens` Property",
+   "words": 256,
+   "changed": 2
+  },
+  {
+   "old": "3.15",
+   "old_title": "externalPropertyFileReferences object",
+   "new": "5.15",
+   "title": "`externalPropertyFileReferences` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.15.1",
+   "old_title": "General",
+   "new": "5.15.1",
+   "title": "General",
+   "words": 31,
+   "changed": 0
+  },
+  {
+   "old": "3.15.2",
+   "old_title": "Rationale",
+   "new": "5.15.2",
+   "title": "Rationale",
+   "words": 357,
+   "changed": 1
+  },
+  {
+   "old": "3.15.3",
+   "old_title": "Properties",
+   "new": "5.15.3",
+   "title": "Properties",
+   "words": 660,
+   "changed": 25
+  },
+  {
+   "old": "3.16",
+   "old_title": "externalPropertyFileReference object",
+   "new": "5.16",
+   "title": "`externalPropertyFileReference` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.16.1",
+   "old_title": "General",
+   "new": "5.16.1",
+   "title": "General",
+   "words": 31,
+   "changed": 0
+  },
+  {
+   "old": "3.16.2",
+   "old_title": "Constraints",
+   "new": "5.16.2",
+   "title": "Constraints",
+   "words": 52,
+   "changed": 0
+  },
+  {
+   "old": "3.16.3",
+   "old_title": "location property",
+   "new": "5.16.3",
+   "title": "`location` Property",
+   "words": 154,
+   "changed": 2
+  },
+  {
+   "old": "3.16.4",
+   "old_title": "guid property",
+   "new": "5.16.4",
+   "title": "`guid` Property",
+   "words": 179,
+   "changed": 0
+  },
+  {
+   "old": "3.16.5",
+   "old_title": "itemCount property",
+   "new": "5.16.5",
+   "title": "`itemCount` Property",
+   "words": 192,
+   "changed": 0
+  },
+  {
+   "old": "3.17",
+   "old_title": "runAutomationDetails object",
+   "new": "5.17",
+   "title": "`runAutomationDetails` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.17.1",
+   "old_title": "General",
+   "new": "5.17.1",
+   "title": "General",
+   "words": 273,
+   "changed": 2
+  },
+  {
+   "old": "3.17.2",
+   "old_title": "description property",
+   "new": "5.17.2",
+   "title": "`description` Property",
+   "words": 30,
+   "changed": 0
+  },
+  {
+   "old": "3.17.3",
+   "old_title": "id property",
+   "new": "5.17.3",
+   "title": "`id` Property",
+   "words": 271,
+   "changed": 0
+  },
+  {
+   "old": "3.17.4",
+   "old_title": "guid property",
+   "new": "5.17.4",
+   "title": "`guid` Property",
+   "words": 60,
+   "changed": 0
+  },
+  {
+   "old": "3.17.5",
+   "old_title": "correlationGuid property",
+   "new": "5.17.5",
+   "title": "`correlationGuid` Property",
+   "words": 136,
+   "changed": 0
+  },
+  {
+   "old": "3.18",
+   "old_title": "tool object",
+   "new": "5.18",
+   "title": "`tool` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.18.1",
+   "old_title": "General",
+   "new": "5.18.1",
+   "title": "General",
+   "words": 242,
+   "changed": 1
+  },
+  {
+   "old": "3.18.2",
+   "old_title": "driver property",
+   "new": "5.18.2",
+   "title": "`driver` Property",
+   "words": 28,
+   "changed": 0
+  },
+  {
+   "old": "3.18.3",
+   "old_title": "extensions property",
+   "new": "5.18.3",
+   "title": "`extensions` Property",
+   "words": 61,
+   "changed": 0
+  },
+  {
+   "old": "3.19",
+   "old_title": "toolComponent object",
+   "new": "5.19",
+   "title": "`toolComponent` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.19.1",
+   "old_title": "General",
+   "new": "5.19.1",
+   "title": "General",
+   "words": 135,
+   "changed": 0
+  },
+  {
+   "old": "3.19.2",
+   "old_title": "Constraints",
+   "new": "5.19.2",
+   "title": "Constraints",
+   "words": 16,
+   "changed": 0
+  },
+  {
+   "old": "3.19.3",
+   "old_title": "Taxonomies",
+   "new": "5.19.3",
+   "title": "Taxonomies",
+   "words": 507,
+   "changed": 1
+  },
+  {
+   "old": "3.19.4",
+   "old_title": "Translations",
+   "new": "5.19.4",
+   "title": "Translations",
+   "words": 483,
+   "changed": 1
+  },
+  {
+   "old": "3.19.5",
+   "old_title": "Policies",
+   "new": "5.19.5",
+   "title": "Policies",
+   "words": 462,
+   "changed": 3
+  },
+  {
+   "old": "3.19.6",
+   "old_title": "guid property",
+   "new": "5.19.6",
+   "title": "`guid` Property",
+   "words": 37,
+   "changed": 0
+  },
+  {
+   "old": "3.19.7",
+   "old_title": "Product hierarchy properties",
+   "new": "5.19.7",
+   "title": "Product hierarchy properties",
+   "words": 56,
+   "changed": 0
+  },
+  {
+   "old": "3.19.8",
+   "old_title": "name property",
+   "new": "5.19.8",
+   "title": "`name` Property",
+   "words": 36,
+   "changed": 0
+  },
+  {
+   "old": "3.19.9",
+   "old_title": "fullName property",
+   "new": "5.19.9",
+   "title": "`fullName` Property",
+   "words": 46,
+   "changed": 0
+  },
+  {
+   "old": "3.19.10",
+   "old_title": "product property",
+   "new": "5.19.10",
+   "title": "`product` Property",
+   "words": 37,
+   "changed": 0
+  },
+  {
+   "old": "3.19.11",
+   "old_title": "productSuite property",
+   "new": "5.19.11",
+   "title": "`productSuite` Property",
+   "words": 39,
+   "changed": 0
+  },
+  {
+   "old": "3.19.12",
+   "old_title": "semanticVersion property",
+   "new": "5.19.12",
+   "title": "`semanticVersion` Property",
+   "words": 144,
+   "changed": 0
+  },
+  {
+   "old": "3.19.13",
+   "old_title": "version property",
+   "new": "5.19.13",
+   "title": "`version` Property",
+   "words": 48,
+   "changed": 0
+  },
+  {
+   "old": "3.19.14",
+   "old_title": "dottedQuadFileVersion property",
+   "new": "5.19.14",
+   "title": "`dottedQuadFileVersion` Property",
+   "words": 121,
+   "changed": 0
+  },
+  {
+   "old": "3.19.15",
+   "old_title": "releaseDateUtc property",
+   "new": "5.19.15",
+   "title": "`releaseDateUtc` Property",
+   "words": 33,
+   "changed": 0
+  },
+  {
+   "old": "3.19.16",
+   "old_title": "downloadUri property",
+   "new": "5.19.16",
+   "title": "`downloadUri` Property",
+   "words": 54,
+   "changed": 0
+  },
+  {
+   "old": "3.19.17",
+   "old_title": "informationUri property",
+   "new": "5.19.17",
+   "title": "`informationUri` Property",
+   "words": 54,
+   "changed": 0
+  },
+  {
+   "old": "3.19.18",
+   "old_title": "organization property",
+   "new": "5.19.18",
+   "title": "`organization` Property",
+   "words": 36,
+   "changed": 0
+  },
+  {
+   "old": "3.19.19",
+   "old_title": "shortDescription property",
+   "new": "5.19.19",
+   "title": "`shortDescription` Property",
+   "words": 51,
+   "changed": 0
+  },
+  {
+   "old": "3.19.20",
+   "old_title": "fullDescription property",
+   "new": "5.19.20",
+   "title": "`fullDescription` Property",
+   "words": 151,
+   "changed": 0
+  },
+  {
+   "old": "3.19.21",
+   "old_title": "language property",
+   "new": "5.19.21",
+   "title": "`language` Property",
+   "words": 141,
+   "changed": 0
+  },
+  {
+   "old": "3.19.22",
+   "old_title": "globalMessageStrings property",
+   "new": "5.19.22",
+   "title": "`globalMessageStrings` Property",
+   "words": 102,
+   "changed": 1
+  },
+  {
+   "old": "3.19.23",
+   "old_title": "rules property",
+   "new": "5.19.23",
+   "title": "`rules` Property",
+   "words": 184,
+   "changed": 1
+  },
+  {
+   "old": "3.19.24",
+   "old_title": "notifications property",
+   "new": "5.19.24",
+   "title": "`notifications` Property",
+   "words": 176,
+   "changed": 1
+  },
+  {
+   "old": "3.19.25",
+   "old_title": "taxa property",
+   "new": "5.19.25",
+   "title": "`taxa` Property",
+   "words": 182,
+   "changed": 1
+  },
+  {
+   "old": "3.19.26",
+   "old_title": "supportedTaxonomies property",
+   "new": "5.19.26",
+   "title": "`supportedTaxonomies` Property",
+   "words": 252,
+   "changed": 3
+  },
+  {
+   "old": "3.19.27",
+   "old_title": "translationMetadata property",
+   "new": "5.19.27",
+   "title": "`translationMetadata` Property",
+   "words": 53,
+   "changed": 0
+  },
+  {
+   "old": "3.19.28",
+   "old_title": "locations property",
+   "new": "5.19.28",
+   "title": "`locations` Property",
+   "words": 42,
+   "changed": 0
+  },
+  {
+   "old": "3.19.29",
+   "old_title": "contents property",
+   "new": "5.19.29",
+   "title": "`contents` Property",
+   "words": 217,
+   "changed": 0
+  },
+  {
+   "old": "3.19.30",
+   "old_title": "isComprehensive property",
+   "new": "5.19.30",
+   "title": "`isComprehensive` Property",
+   "words": 190,
+   "changed": 0
+  },
+  {
+   "old": "3.19.31",
+   "old_title": "localizedDataSemanticVersion property",
+   "new": "5.19.31",
+   "title": "`localizedDataSemanticVersion` Property",
+   "words": 144,
+   "changed": 0
+  },
+  {
+   "old": "3.19.32",
+   "old_title": "minimumRequiredLocalizedDataSemanticVersion property",
+   "new": "5.19.32",
+   "title": "`minimumRequiredLocalizedDataSemanticVersion` Property",
+   "words": 242,
+   "changed": 1
+  },
+  {
+   "old": "3.19.33",
+   "old_title": "associatedComponent property",
+   "new": "5.19.33",
+   "title": "`associatedComponent` Property",
+   "words": 183,
+   "changed": 0
+  },
+  {
+   "old": "3.20",
+   "old_title": "invocation object",
+   "new": "5.20",
+   "title": "`invocation` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.20.1",
+   "old_title": "General",
+   "new": "5.20.1",
+   "title": "General",
+   "words": 13,
+   "changed": 0
+  },
+  {
+   "old": "3.20.2",
+   "old_title": "commandLine property",
+   "new": "5.20.2",
+   "title": "`commandLine` Property",
+   "words": 275,
+   "changed": 0
+  },
+  {
+   "old": "3.20.3",
+   "old_title": "arguments property",
+   "new": "5.20.3",
+   "title": "arguments property",
+   "words": 141,
+   "changed": 0
+  },
+  {
+   "old": "3.20.4",
+   "old_title": "responseFiles property",
+   "new": "5.20.4",
+   "title": "`responseFiles` Property",
+   "words": 157,
+   "changed": 4
+  },
+  {
+   "old": "3.20.5",
+   "old_title": "ruleConfigurationOverrides property",
+   "new": "5.20.5",
+   "title": "`ruleConfigurationOverrides` Property",
+   "words": 72,
+   "changed": 0
+  },
+  {
+   "old": "3.20.6",
+   "old_title": "notificationConfigurationOverrides property",
+   "new": "5.20.6",
+   "title": "`notificationConfigurationOverrides` Property",
+   "words": 72,
+   "changed": 0
+  },
+  {
+   "old": "3.20.7",
+   "old_title": "startTimeUtc property",
+   "new": "5.20.7",
+   "title": "`startTimeUtc` Property",
+   "words": 32,
+   "changed": 0
+  },
+  {
+   "old": "3.20.8",
+   "old_title": "endTimeUtc property",
+   "new": "5.20.8",
+   "title": "`endTimeUtc` Property",
+   "words": 32,
+   "changed": 0
+  },
+  {
+   "old": "3.20.9",
+   "old_title": "exitCode property",
+   "new": "5.20.9",
+   "title": "`exitCode` Property",
+   "words": 52,
+   "changed": 0
+  },
+  {
+   "old": "3.20.10",
+   "old_title": "exitCodeDescription property",
+   "new": "5.20.10",
+   "title": "`exitCodeDescription` Property",
+   "words": 55,
+   "changed": 2
+  },
+  {
+   "old": "3.20.11",
+   "old_title": "exitSignalName property",
+   "new": "5.20.11",
+   "title": "`exitSignalName` Property",
+   "words": 60,
+   "changed": 0
+  },
+  {
+   "old": "3.20.12",
+   "old_title": "exitSignalNumber property",
+   "new": "5.20.12",
+   "title": "`exitSignalNumber` Property",
+   "words": 64,
+   "changed": 1
+  },
+  {
+   "old": "3.20.13",
+   "old_title": "processStartFailureMessage property",
+   "new": "5.20.13",
+   "title": "`processStartFailureMessage` Property",
+   "words": 106,
+   "changed": 1
+  },
+  {
+   "old": "3.20.14",
+   "old_title": "executionSuccessful property",
+   "new": "5.20.14",
+   "title": "`executionSuccessful` Property",
+   "words": 75,
+   "changed": 1
+  },
+  {
+   "old": "3.20.15",
+   "old_title": "machine property",
+   "new": "5.20.15",
+   "title": "`machine` Property",
+   "words": 29,
+   "changed": 0
+  },
+  {
+   "old": "3.20.16",
+   "old_title": "account property",
+   "new": "5.20.16",
+   "title": "`account` Property",
+   "words": 29,
+   "changed": 0
+  },
+  {
+   "old": "3.20.17",
+   "old_title": "processId property",
+   "new": "5.20.17",
+   "title": "`processId` Property",
+   "words": 25,
+   "changed": 0
+  },
+  {
+   "old": "3.20.18",
+   "old_title": "executableLocation property",
+   "new": "5.20.18",
+   "title": "`executableLocation` Property",
+   "words": 123,
+   "changed": 0
+  },
+  {
+   "old": "3.20.19",
+   "old_title": "workingDirectory property",
+   "new": "5.20.19",
+   "title": "`workingDirectory` Property",
+   "words": 61,
+   "changed": 0
+  },
+  {
+   "old": "3.20.20",
+   "old_title": "environmentVariables property",
+   "new": "5.20.20",
+   "title": "`environmentVariables` Property",
+   "words": 232,
+   "changed": 0
+  },
+  {
+   "old": "3.20.21",
+   "old_title": "toolExecutionNotifications property",
+   "new": "5.20.21",
+   "title": "`toolExecutionNotifications` Property",
+   "words": 336,
+   "changed": 0
+  },
+  {
+   "old": "3.20.22",
+   "old_title": "toolConfigurationNotifications property",
+   "new": "5.20.22",
+   "title": "`toolConfigurationNotifications` Property",
+   "words": 406,
+   "changed": 3
+  },
+  {
+   "old": "3.20.23",
+   "old_title": "stdin, stdout, stderr, and stdoutStderr properties",
+   "new": "5.20.23",
+   "title": "`stdin`, `stdout`, `stderr`, and `stdoutStderr` Properties",
+   "words": 144,
+   "changed": 0
+  },
+  {
+   "old": "3.21",
+   "old_title": "attachment object",
+   "new": "5.21",
+   "title": "`attachment` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.21.1",
+   "old_title": "General",
+   "new": "5.21.1",
+   "title": "General",
+   "words": 117,
+   "changed": 1
+  },
+  {
+   "old": "3.21.2",
+   "old_title": "description property",
+   "new": "5.21.2",
+   "title": "`description` Property",
+   "words": 25,
+   "changed": 0
+  },
+  {
+   "old": "3.21.3",
+   "old_title": "location property",
+   "new": "5.21.3",
+   "title": "`location` Property",
+   "words": 25,
+   "changed": 0
+  },
+  {
+   "old": "3.21.4",
+   "old_title": "regions property",
+   "new": "5.21.4",
+   "title": "`regions` Property",
+   "words": 55,
+   "changed": 0
+  },
+  {
+   "old": "3.21.5",
+   "old_title": "rectangles property",
+   "new": "5.21.5",
+   "title": "`rectangles` Property",
+   "words": 85,
+   "changed": 0
+  },
+  {
+   "old": "3.22",
+   "old_title": "conversion object",
+   "new": "5.22",
+   "title": "`conversion` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.22.1",
+   "old_title": "General",
+   "new": "5.22.1",
+   "title": "General",
+   "words": 82,
+   "changed": 5
+  },
+  {
+   "old": "3.22.2",
+   "old_title": "tool property",
+   "new": "5.22.2",
+   "title": "`tool` Property",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.22.3",
+   "old_title": "invocation property",
+   "new": "5.22.3",
+   "title": "`invocation` Property",
+   "words": 25,
+   "changed": 0
+  },
+  {
+   "old": "3.22.4",
+   "old_title": "analysisToolLogFiles property",
+   "new": "5.22.4",
+   "title": "`analysisToolLogFiles` Property",
+   "words": 117,
+   "changed": 0
+  },
+  {
+   "old": "3.23",
+   "old_title": "versionControlDetails object",
+   "new": "5.23",
+   "title": "`versionControlDetails` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.23.1",
+   "old_title": "General",
+   "new": "5.23.1",
+   "title": "General",
+   "words": 33,
+   "changed": 0
+  },
+  {
+   "old": "3.23.2",
+   "old_title": "Constraints",
+   "new": "5.23.2",
+   "title": "Constraints",
+   "words": 134,
+   "changed": 0
+  },
+  {
+   "old": "3.23.3",
+   "old_title": "repositoryUri property",
+   "new": "5.23.3",
+   "title": "`repositoryUri` Property",
+   "words": 30,
+   "changed": 0
+  },
+  {
+   "old": "3.23.4",
+   "old_title": "revisionId property",
+   "new": "5.23.4",
+   "title": "revisionId` Property",
+   "words": 30,
+   "changed": 0
+  },
+  {
+   "old": "3.23.5",
+   "old_title": "branch property",
+   "new": "5.23.5",
+   "title": "`branch` Property",
+   "words": 32,
+   "changed": 0
+  },
+  {
+   "old": "3.23.6",
+   "old_title": "revisionTag property",
+   "new": "5.23.6",
+   "title": "`revisionTag` Property",
+   "words": 108,
+   "changed": 0
+  },
+  {
+   "old": "3.23.7",
+   "old_title": "asOfTimeUtc property",
+   "new": "5.23.7",
+   "title": "`asOfTimeUtc` Property",
+   "words": 85,
+   "changed": 0
+  },
+  {
+   "old": "3.23.8",
+   "old_title": "mappedTo property",
+   "new": "5.23.8",
+   "title": "`mappedTo` Property",
+   "words": 485,
+   "changed": 11
+  },
+  {
+   "old": "3.24",
+   "old_title": "artifact object",
+   "new": "5.24",
+   "title": "`artifact` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.24.1",
+   "old_title": "General",
+   "new": "5.24.1",
+   "title": "General",
+   "words": 7,
+   "changed": 0
+  },
+  {
+   "old": "3.24.2",
+   "old_title": "location property",
+   "new": "5.24.2",
+   "title": "`location property",
+   "words": 215,
+   "changed": 0
+  },
+  {
+   "old": "3.24.3",
+   "old_title": "parentIndex property",
+   "new": "5.24.3",
+   "title": "`parentIndex` Property",
+   "words": 222,
+   "changed": 3
+  },
+  {
+   "old": "3.24.4",
+   "old_title": "offset property",
+   "new": "5.24.4",
+   "title": "`offset` Property",
+   "words": 189,
+   "changed": 0
+  },
+  {
+   "old": "3.24.5",
+   "old_title": "length property",
+   "new": "5.24.5",
+   "title": "`length` Property",
+   "words": 41,
+   "changed": 0
+  },
+  {
+   "old": "3.24.6",
+   "old_title": "roles property",
+   "new": "5.24.6",
+   "title": "`roles` Property",
+   "words": 645,
+   "changed": 35
+  },
+  {
+   "old": "3.24.7",
+   "old_title": "mimeType property",
+   "new": "5.24.7",
+   "title": "`mimeType` Property",
+   "words": 35,
+   "changed": 0
+  },
+  {
+   "old": "3.24.8",
+   "old_title": "contents property",
+   "new": "5.24.8",
+   "title": "`contents` Property",
+   "words": 25,
+   "changed": 0
+  },
+  {
+   "old": "3.24.9",
+   "old_title": "encoding property",
+   "new": "5.24.9",
+   "title": "`encoding` Property",
+   "words": 143,
+   "changed": 2
+  },
+  {
+   "old": "3.24.10",
+   "old_title": "sourceLanguage property",
+   "new": "5.24.10",
+   "title": "`sourceLanguage` Property",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.24.10.1",
+   "old_title": "General",
+   "new": "5.24.10.1",
+   "title": "General",
+   "words": 270,
+   "changed": 0
+  },
+  {
+   "old": "3.24.10.2",
+   "old_title": "Source language identifier conventions and practices",
+   "new": "5.24.10.2",
+   "title": "Source language identifier conventions and practices",
+   "words": 123,
+   "changed": 0
+  },
+  {
+   "old": "3.24.11",
+   "old_title": "hashes property",
+   "new": "5.24.11",
+   "title": "`hashes` Property",
+   "words": 653,
+   "changed": 1
+  },
+  {
+   "old": "3.24.12",
+   "old_title": "lastModifiedTimeUtc property",
+   "new": "5.24.12",
+   "title": "`lastModifiedTimeUtc` Property",
+   "words": 81,
+   "changed": 0
+  },
+  {
+   "old": "3.24.13",
+   "old_title": "description property",
+   "new": "5.24.13",
+   "title": "`description` Property",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.25",
+   "old_title": "specialLocations object",
+   "new": "5.25",
+   "title": "`specialLocations` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.25.1",
+   "old_title": "General",
+   "new": "5.25.1",
+   "title": "General",
+   "words": 35,
+   "changed": 0
+  },
+  {
+   "old": "3.25.2",
+   "old_title": "displayBase property",
+   "new": "5.25.2",
+   "title": "`displayBase` Property",
+   "words": 323,
+   "changed": 9
+  },
+  {
+   "old": "3.26",
+   "old_title": "translationMetadata object",
+   "new": "5.26",
+   "title": "`translationMetadata` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.26.1",
+   "old_title": "General",
+   "new": "5.26.1",
+   "title": "General",
+   "words": 150,
+   "changed": 5
+  },
+  {
+   "old": "3.26.2",
+   "old_title": "name property",
+   "new": "5.26.2",
+   "title": "`name` Property",
+   "words": 20,
+   "changed": 0
+  },
+  {
+   "old": "3.26.3",
+   "old_title": "fullName property",
+   "new": "5.26.3",
+   "title": "`fullName` Property",
+   "words": 27,
+   "changed": 0
+  },
+  {
+   "old": "3.26.4",
+   "old_title": "shortDescription property",
+   "new": "5.26.4",
+   "title": "`shortDescription` Property",
+   "words": 25,
+   "changed": 0
+  },
+  {
+   "old": "3.26.5",
+   "old_title": "fullDescription property",
+   "new": "5.26.5",
+   "title": "`fullDescription` Property",
+   "words": 25,
+   "changed": 0
+  },
+  {
+   "old": "3.26.6",
+   "old_title": "downloadUri property",
+   "new": "5.26.6",
+   "title": "`downloadUri` Property",
+   "words": 26,
+   "changed": 0
+  },
+  {
+   "old": "3.26.7",
+   "old_title": "informationUri property",
+   "new": "5.26.7",
+   "title": "`informationUri` Property",
+   "words": 28,
+   "changed": 0
+  },
+  {
+   "old": "3.27",
+   "old_title": "result object",
+   "new": "5.27",
+   "title": "`result` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.27.1",
+   "old_title": "General",
+   "new": "5.27.1",
+   "title": "General",
+   "words": 59,
+   "changed": 0
+  },
+  {
+   "old": "3.27.2",
+   "old_title": "Distinguishing logically identical from logically distinct results",
+   "new": "5.27.2",
+   "title": "Distinguishing logically identical from logically distinct results",
+   "words": 286,
+   "changed": 0
+  },
+  {
+   "old": "3.27.3",
+   "old_title": "guid property",
+   "new": "5.27.3",
+   "title": "guid property",
+   "words": 115,
+   "changed": 0
+  },
+  {
+   "old": "3.27.4",
+   "old_title": "correlationGuid property",
+   "new": "5.27.4",
+   "title": "`correlationGuid` Property",
+   "words": 128,
+   "changed": 0
+  },
+  {
+   "old": "3.27.5",
+   "old_title": "ruleId property",
+   "new": "5.27.5",
+   "title": "`ruleId` Property",
+   "words": 451,
+   "changed": 1
+  },
+  {
+   "old": "3.27.6",
+   "old_title": "ruleIndex property",
+   "new": "5.27.6",
+   "title": "`ruleIndex` Property",
+   "words": 85,
+   "changed": 0
+  },
+  {
+   "old": "3.27.7",
+   "old_title": "rule property",
+   "new": "5.27.7",
+   "title": "`rule` Property",
+   "words": 326,
+   "changed": 0
+  },
+  {
+   "old": "3.27.8",
+   "old_title": "taxa property",
+   "new": "5.27.8",
+   "title": "`taxa` Property",
+   "words": 506,
+   "changed": 2
+  },
+  {
+   "old": "3.27.9",
+   "old_title": "kind property",
+   "new": "5.27.9",
+   "title": "`kind` Property",
+   "words": 451,
+   "changed": 1
+  },
+  {
+   "old": "3.27.10",
+   "old_title": "level property",
+   "new": "5.27.10",
+   "title": "`level` Property",
+   "words": 373,
+   "changed": 22
+  },
+  {
+   "old": "3.27.11",
+   "old_title": "message property",
+   "new": "5.27.11",
+   "title": "`message` Property",
+   "words": 352,
+   "changed": 2
+  },
+  {
+   "old": "3.27.12",
+   "old_title": "locations property",
+   "new": "5.27.12",
+   "title": "`locations` Property",
+   "words": 406,
+   "changed": 0
+  },
+  {
+   "old": "3.27.13",
+   "old_title": "analysisTarget property",
+   "new": "5.27.13",
+   "title": "`analysisTarget` Property",
+   "words": 119,
+   "changed": 1
+  },
+  {
+   "old": "3.27.14",
+   "old_title": "webRequest property",
+   "new": "5.27.14",
+   "title": "`webRequest` Property",
+   "words": 38,
+   "changed": 0
+  },
+  {
+   "old": "3.27.15",
+   "old_title": "webResponse property",
+   "new": "5.27.15",
+   "title": "`webResponse` Property",
+   "words": 41,
+   "changed": 0
+  },
+  {
+   "old": "3.27.16",
+   "old_title": "fingerprints property",
+   "new": "5.27.16",
+   "title": "`fingerprints` Property",
+   "words": 449,
+   "changed": 16
+  },
+  {
+   "old": "3.27.17",
+   "old_title": "partialFingerprints property",
+   "new": "5.27.17",
+   "title": "`partialFingerprints` Property",
+   "words": 500,
+   "changed": 5
+  },
+  {
+   "old": "3.27.18",
+   "old_title": "codeFlows property",
+   "new": "5.27.18",
+   "title": "`codeFlows` Property",
+   "words": 78,
+   "changed": 0
+  },
+  {
+   "old": "3.27.19",
+   "old_title": "graphs property",
+   "new": "5.27.19",
+   "title": "`graphs` Property",
+   "words": 123,
+   "changed": 0
+  },
+  {
+   "old": "3.27.20",
+   "old_title": "graphTraversals property",
+   "new": "5.27.20",
+   "title": "`graphTraversals` Property",
+   "words": 85,
+   "changed": 0
+  },
+  {
+   "old": "3.27.21",
+   "old_title": "stacks property",
+   "new": "5.27.21",
+   "title": "`stacks` Property",
+   "words": 82,
+   "changed": 0
+  },
+  {
+   "old": "3.27.22",
+   "old_title": "relatedLocations property",
+   "new": "5.27.22",
+   "title": "`relatedLocations` Property",
+   "words": 236,
+   "changed": 6
+  },
+  {
+   "old": "3.27.23",
+   "old_title": "suppressions property",
+   "new": "5.27.23",
+   "title": "`suppressions` Property",
+   "words": 233,
+   "changed": 0
+  },
+  {
+   "old": "3.27.24",
+   "old_title": "baselineState property",
+   "new": "5.27.24",
+   "title": "`baselineState` Property",
+   "words": 491,
+   "changed": 0
+  },
+  {
+   "old": "3.27.25",
+   "old_title": "rank property",
+   "new": "5.27.25",
+   "title": "`rank` Property",
+   "words": 247,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "5.27.26",
+   "title": "`precision` Property",
+   "words": 168,
+   "changed": 168
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "5.27.27",
+   "title": "`securitySeverity` Property",
+   "words": 195,
+   "changed": 195
+  },
+  {
+   "old": "3.27.26",
+   "old_title": "attachments property",
+   "new": "5.27.28",
+   "title": "`attachments` Property",
+   "words": 40,
+   "changed": 0
+  },
+  {
+   "old": "3.27.27",
+   "old_title": "workItemUris property",
+   "new": "5.27.29",
+   "title": "`workItemUris` Property",
+   "words": 210,
+   "changed": 0
+  },
+  {
+   "old": "3.27.28",
+   "old_title": "hostedViewerUri property",
+   "new": "5.27.30",
+   "title": "`hostedViewerUri` Property",
+   "words": 112,
+   "changed": 0
+  },
+  {
+   "old": "3.27.29",
+   "old_title": "provenance property",
+   "new": "5.27.31",
+   "title": "`provenance` Property",
+   "words": 29,
+   "changed": 0
+  },
+  {
+   "old": "3.27.30",
+   "old_title": "fixes property",
+   "new": "5.27.32",
+   "title": "`fixes` Property",
+   "words": 27,
+   "changed": 0
+  },
+  {
+   "old": "3.27.31",
+   "old_title": "occurrenceCount property",
+   "new": "5.27.33",
+   "title": "`occurrenceCount` Property",
+   "words": 187,
+   "changed": 0
+  },
+  {
+   "old": "3.28",
+   "old_title": "location object",
+   "new": "5.28",
+   "title": "`location` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.28.1",
+   "old_title": "General",
+   "new": "5.28.1",
+   "title": "General",
+   "words": 254,
+   "changed": 0
+  },
+  {
+   "old": "3.28.2",
+   "old_title": "id property",
+   "new": "5.28.2",
+   "title": "`id` Property",
+   "words": 197,
+   "changed": 10
+  },
+  {
+   "old": "3.28.3",
+   "old_title": "physicalLocation property",
+   "new": "5.28.3",
+   "title": "`physicalLocation` Property",
+   "words": 86,
+   "changed": 0
+  },
+  {
+   "old": "3.28.4",
+   "old_title": "logicalLocations property",
+   "new": "5.28.4",
+   "title": "`logicalLocations` Property",
+   "words": 145,
+   "changed": 0
+  },
+  {
+   "old": "3.28.5",
+   "old_title": "message property",
+   "new": "5.28.5",
+   "title": "`message` Property",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.28.6",
+   "old_title": "annotations property",
+   "new": "5.28.6",
+   "title": "`annotations` Property",
+   "words": 134,
+   "changed": 2
+  },
+  {
+   "old": "3.28.7",
+   "old_title": "relationships property",
+   "new": "5.28.7",
+   "title": "`relationships` Property",
+   "words": 71,
+   "changed": 0
+  },
+  {
+   "old": "3.29",
+   "old_title": "physicalLocation object",
+   "new": "5.29",
+   "title": "`physicalLocation` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.29.1",
+   "old_title": "General",
+   "new": "5.29.1",
+   "title": "General",
+   "words": 28,
+   "changed": 0
+  },
+  {
+   "old": "3.29.2",
+   "old_title": "Constraints",
+   "new": "5.29.2",
+   "title": "Constraints",
+   "words": 45,
+   "changed": 0
+  },
+  {
+   "old": "3.29.3",
+   "old_title": "artifactLocation property",
+   "new": "5.29.3",
+   "title": "`artifactLocation` Property",
+   "words": 37,
+   "changed": 0
+  },
+  {
+   "old": "3.29.4",
+   "old_title": "region property",
+   "new": "5.29.4",
+   "title": "`region` Property",
+   "words": 226,
+   "changed": 1
+  },
+  {
+   "old": "3.29.5",
+   "old_title": "contextRegion property",
+   "new": "5.29.5",
+   "title": "`contextRegion` Property",
+   "words": 177,
+   "changed": 1
+  },
+  {
+   "old": "3.29.6",
+   "old_title": "address property",
+   "new": "5.29.6",
+   "title": "`address` Property",
+   "words": 40,
+   "changed": 0
+  },
+  {
+   "old": "3.30",
+   "old_title": "region object",
+   "new": "5.30",
+   "title": "`region` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.30.1",
+   "old_title": "General",
+   "new": "5.30.1",
+   "title": "General",
+   "words": 241,
+   "changed": 0
+  },
+  {
+   "old": "3.30.2",
+   "old_title": "Text regions",
+   "new": "5.30.2",
+   "title": "Text Regions",
+   "words": 964,
+   "changed": 3
+  },
+  {
+   "old": "3.30.3",
+   "old_title": "Binary regions",
+   "new": "5.30.3",
+   "title": "Binary Regions",
+   "words": 69,
+   "changed": 2
+  },
+  {
+   "old": "3.30.4",
+   "old_title": "Independence of text and binary regions",
+   "new": "5.30.4",
+   "title": "Independence of Text and Binary Regions",
+   "words": 186,
+   "changed": 2
+  },
+  {
+   "old": "3.30.5",
+   "old_title": "startLine property",
+   "new": "5.30.5",
+   "title": "`startLine` Property",
+   "words": 40,
+   "changed": 0
+  },
+  {
+   "old": "3.30.6",
+   "old_title": "startColumn property",
+   "new": "5.30.6",
+   "title": "`startColumn` Property",
+   "words": 46,
+   "changed": 0
+  },
+  {
+   "old": "3.30.7",
+   "old_title": "endLine property",
+   "new": "5.30.7",
+   "title": "`endLine` Property",
+   "words": 51,
+   "changed": 0
+  },
+  {
+   "old": "3.30.8",
+   "old_title": "endColumn property",
+   "new": "5.30.8",
+   "title": "`endColumn` Property",
+   "words": 67,
+   "changed": 0
+  },
+  {
+   "old": "3.30.9",
+   "old_title": "charOffset property",
+   "new": "5.30.9",
+   "title": "`charOffset` Property",
+   "words": 61,
+   "changed": 0
+  },
+  {
+   "old": "3.30.10",
+   "old_title": "charLength property",
+   "new": "5.30.10",
+   "title": "`charLength` Property",
+   "words": 120,
+   "changed": 0
+  },
+  {
+   "old": "3.30.11",
+   "old_title": "byteOffset property",
+   "new": "5.30.11",
+   "title": "`byteOffset` Property",
+   "words": 57,
+   "changed": 0
+  },
+  {
+   "old": "3.30.12",
+   "old_title": "byteLength property",
+   "new": "5.30.12",
+   "title": "`byteLength` Property",
+   "words": 114,
+   "changed": 0
+  },
+  {
+   "old": "3.30.13",
+   "old_title": "snippet property",
+   "new": "5.30.13",
+   "title": "`snippet` Property",
+   "words": 88,
+   "changed": 0
+  },
+  {
+   "old": "3.30.14",
+   "old_title": "message property",
+   "new": "5.30.14",
+   "title": "`message` Property",
+   "words": 60,
+   "changed": 0
+  },
+  {
+   "old": "3.30.15",
+   "old_title": "sourceLanguage property",
+   "new": "5.30.15",
+   "title": "`sourceLanguage` Property",
+   "words": 249,
+   "changed": 0
+  },
+  {
+   "old": "3.31",
+   "old_title": "rectangle object",
+   "new": "5.31",
+   "title": "`rectangle` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.31.1",
+   "old_title": "General",
+   "new": "5.31.1",
+   "title": "General",
+   "words": 36,
+   "changed": 0
+  },
+  {
+   "old": "3.31.2",
+   "old_title": "top, left, bottom, and right properties",
+   "new": "5.31.2",
+   "title": "`top`, `left`, `bottom`, and `right` Properties",
+   "words": 136,
+   "changed": 0
+  },
+  {
+   "old": "3.31.3",
+   "old_title": "message property",
+   "new": "5.31.3",
+   "title": "`message` Property",
+   "words": 63,
+   "changed": 0
+  },
+  {
+   "old": "3.32",
+   "old_title": "address object",
+   "new": "5.32",
+   "title": "`address` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.32.1",
+   "old_title": "General",
+   "new": "5.32.1",
+   "title": "General",
+   "words": 23,
+   "changed": 0
+  },
+  {
+   "old": "3.32.2",
+   "old_title": "Parent-child relationships",
+   "new": "5.32.2",
+   "title": "Parent-child Relationships",
+   "words": 142,
+   "changed": 1
+  },
+  {
+   "old": "3.32.3",
+   "old_title": "Absolute address calculation",
+   "new": "5.32.3",
+   "title": "Absolute Address Calculation",
+   "words": 171,
+   "changed": 0
+  },
+  {
+   "old": "3.32.4",
+   "old_title": "Relative address calculation",
+   "new": "5.32.4",
+   "title": "Relative Address Calculation",
+   "words": 171,
+   "changed": 0
+  },
+  {
+   "old": "3.32.5",
+   "old_title": "index property",
+   "new": "5.32.5",
+   "title": "`index` Property",
+   "words": 215,
+   "changed": 0
+  },
+  {
+   "old": "3.32.6",
+   "old_title": "absoluteAddress property",
+   "new": "5.32.6",
+   "title": "`absoluteAddress` Property",
+   "words": 43,
+   "changed": 0
+  },
+  {
+   "old": "3.32.7",
+   "old_title": "relativeAddress property",
+   "new": "5.32.7",
+   "title": "`relativeAddress` Property",
+   "words": 60,
+   "changed": 0
+  },
+  {
+   "old": "3.32.8",
+   "old_title": "offsetFromParent property",
+   "new": "5.32.8",
+   "title": "`offsetFromParent` Property",
+   "words": 122,
+   "changed": 0
+  },
+  {
+   "old": "3.32.9",
+   "old_title": "length property",
+   "new": "5.32.9",
+   "title": "`length` Property",
+   "words": 82,
+   "changed": 0
+  },
+  {
+   "old": "3.32.10",
+   "old_title": "name property",
+   "new": "5.32.10",
+   "title": "`name` Property",
+   "words": 20,
+   "changed": 0
+  },
+  {
+   "old": "3.32.11",
+   "old_title": "fullyQualifiedName property",
+   "new": "5.32.11",
+   "title": "`fullyQualifiedName` Property",
+   "words": 57,
+   "changed": 0
+  },
+  {
+   "old": "3.32.12",
+   "old_title": "kind property",
+   "new": "5.32.12",
+   "title": "`kind` Property",
+   "words": 310,
+   "changed": 0
+  },
+  {
+   "old": "3.32.13",
+   "old_title": "parentIndex property",
+   "new": "5.32.13",
+   "title": "`parentIndex` Property",
+   "words": 52,
+   "changed": 0
+  },
+  {
+   "old": "3.33",
+   "old_title": "logicalLocation object",
+   "new": "5.33",
+   "title": "`logicalLocation` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.33.1",
+   "old_title": "General",
+   "new": "5.33.1",
+   "title": "General",
+   "words": 60,
+   "changed": 0
+  },
+  {
+   "old": "3.33.2",
+   "old_title": "Logical location naming rules",
+   "new": "5.33.2",
+   "title": "Logical Location Naming Rules",
+   "words": 293,
+   "changed": 1
+  },
+  {
+   "old": "3.33.3",
+   "old_title": "index property",
+   "new": "5.33.3",
+   "title": "`index` Property",
+   "words": 215,
+   "changed": 0
+  },
+  {
+   "old": "3.33.4",
+   "old_title": "name property",
+   "new": "5.33.4",
+   "title": "`name` Property",
+   "words": 158,
+   "changed": 1
+  },
+  {
+   "old": "3.33.5",
+   "old_title": "fullyQualifiedName property",
+   "new": "5.33.5",
+   "title": "`fullyQualifiedName` Property",
+   "words": 339,
+   "changed": 2
+  },
+  {
+   "old": "3.33.6",
+   "old_title": "decoratedName property",
+   "new": "5.33.6",
+   "title": "`decoratedName` Property",
+   "words": 89,
+   "changed": 1
+  },
+  {
+   "old": "3.33.7",
+   "old_title": "kind property",
+   "new": "5.33.7",
+   "title": "`kind` Property",
+   "words": 549,
+   "changed": 15
+  },
+  {
+   "old": "3.33.8",
+   "old_title": "parentIndex property",
+   "new": "5.33.8",
+   "title": "`parentIndex` Property",
+   "words": 160,
+   "changed": 1
+  },
+  {
+   "old": "3.34",
+   "old_title": "locationRelationship object",
+   "new": "5.34",
+   "title": "`locationRelationship` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.34.1",
+   "old_title": "General",
+   "new": "5.34.1",
+   "title": "General",
+   "words": 208,
+   "changed": 2
+  },
+  {
+   "old": "3.34.2",
+   "old_title": "target property",
+   "new": "5.34.2",
+   "title": "`target` Property",
+   "words": 59,
+   "changed": 0
+  },
+  {
+   "old": "3.34.3",
+   "old_title": "kinds property",
+   "new": "5.34.3",
+   "title": "`kinds` Property",
+   "words": 168,
+   "changed": 0
+  },
+  {
+   "old": "3.34.4",
+   "old_title": "description property",
+   "new": "5.34.4",
+   "title": "`description` Property",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.35",
+   "old_title": "suppression object",
+   "new": "5.35",
+   "title": "`suppression` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.35.1",
+   "old_title": "General",
+   "new": "5.35.1",
+   "title": "General",
+   "words": 142,
+   "changed": 0
+  },
+  {
+   "old": "3.35.2",
+   "old_title": "kind property",
+   "new": "5.35.2",
+   "title": "`kind` Property",
+   "words": 94,
+   "changed": 0
+  },
+  {
+   "old": "3.35.3",
+   "old_title": "status property",
+   "new": "5.35.3",
+   "title": "`status` Property",
+   "words": 54,
+   "changed": 0
+  },
+  {
+   "old": "3.35.4",
+   "old_title": "location property",
+   "new": "5.35.4",
+   "title": "`location` Property",
+   "words": 356,
+   "changed": 0
+  },
+  {
+   "old": "3.35.5",
+   "old_title": "guid property",
+   "new": "5.35.5",
+   "title": "`guid` Property",
+   "words": 43,
+   "changed": 0
+  },
+  {
+   "old": "3.35.6",
+   "old_title": "justification property",
+   "new": "5.35.6",
+   "title": "`justification` Property",
+   "words": 95,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "5.35.7",
+   "title": "`justificationType` Property",
+   "words": 369,
+   "changed": 369
+  },
+  {
+   "old": "3.36",
+   "old_title": "codeFlow object",
+   "new": "5.36",
+   "title": "`codeFlow` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.36.1",
+   "old_title": "General",
+   "new": "5.36.1",
+   "title": "General",
+   "words": 186,
+   "changed": 1
+  },
+  {
+   "old": "3.36.2",
+   "old_title": "message property",
+   "new": "5.36.2",
+   "title": "`message` Property",
+   "words": 23,
+   "changed": 0
+  },
+  {
+   "old": "3.36.3",
+   "old_title": "threadFlows property",
+   "new": "5.36.3",
+   "title": "`threadFlows` Property",
+   "words": 47,
+   "changed": 0
+  },
+  {
+   "old": "3.37",
+   "old_title": "threadFlow object",
+   "new": "5.37",
+   "title": "`threadFlow` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.37.1",
+   "old_title": "General",
+   "new": "5.37.1",
+   "title": "General",
+   "words": 35,
+   "changed": 0
+  },
+  {
+   "old": "3.37.2",
+   "old_title": "id property",
+   "new": "5.37.2",
+   "title": "`id` Property",
+   "words": 72,
+   "changed": 0
+  },
+  {
+   "old": "3.37.3",
+   "old_title": "message property",
+   "new": "5.37.3",
+   "title": "`message` Property",
+   "words": 23,
+   "changed": 0
+  },
+  {
+   "old": "3.37.4",
+   "old_title": "initialState property",
+   "new": "5.37.4",
+   "title": "`initialState` Property",
+   "words": 116,
+   "changed": 0
+  },
+  {
+   "old": "3.37.5",
+   "old_title": "immutableState property",
+   "new": "5.37.5",
+   "title": "`immutableState` Property",
+   "words": 71,
+   "changed": 1
+  },
+  {
+   "old": "3.37.6",
+   "old_title": "locations property",
+   "new": "5.37.6",
+   "title": "`locations` Property",
+   "words": 112,
+   "changed": 0
+  },
+  {
+   "old": "3.38",
+   "old_title": "threadFlowLocation object",
+   "new": "5.38",
+   "title": "`threadFlowLocation` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.38.1",
+   "old_title": "General",
+   "new": "5.38.1",
+   "title": "General",
+   "words": 23,
+   "changed": 0
+  },
+  {
+   "old": "3.38.2",
+   "old_title": "index property",
+   "new": "5.38.2",
+   "title": "`index` Property",
+   "words": 492,
+   "changed": 5
+  },
+  {
+   "old": "3.38.3",
+   "old_title": "location property",
+   "new": "5.38.3",
+   "title": "`location` Propertyy",
+   "words": 315,
+   "changed": 3
+  },
+  {
+   "old": "3.38.4",
+   "old_title": "module property",
+   "new": "5.38.4",
+   "title": "`module` Property",
+   "words": 29,
+   "changed": 0
+  },
+  {
+   "old": "3.38.5",
+   "old_title": "stack property",
+   "new": "5.38.5",
+   "title": "`stack` Property",
+   "words": 27,
+   "changed": 0
+  },
+  {
+   "old": "3.38.6",
+   "old_title": "webRequest property",
+   "new": "5.38.6",
+   "title": "`webRequest` Property",
+   "words": 37,
+   "changed": 0
+  },
+  {
+   "old": "3.38.7",
+   "old_title": "webResponse property",
+   "new": "5.38.7",
+   "title": "`webResponse` Property",
+   "words": 40,
+   "changed": 0
+  },
+  {
+   "old": "3.38.8",
+   "old_title": "kinds property",
+   "new": "5.38.8",
+   "title": "`kinds` Property",
+   "words": 701,
+   "changed": 217
+  },
+  {
+   "old": "3.38.9",
+   "old_title": "state property",
+   "new": "5.38.9",
+   "title": "`state` Property",
+   "words": 361,
+   "changed": 1
+  },
+  {
+   "old": "3.38.10",
+   "old_title": "nestingLevel property",
+   "new": "5.38.10",
+   "title": "`nestingLevel` Property",
+   "words": 70,
+   "changed": 0
+  },
+  {
+   "old": "3.38.11",
+   "old_title": "executionOrder property",
+   "new": "5.38.11",
+   "title": "`executionOrder` Property",
+   "words": 183,
+   "changed": 0
+  },
+  {
+   "old": "3.38.12",
+   "old_title": "executionTimeUtc property",
+   "new": "5.38.12",
+   "title": "`executionTimeUtc` Property",
+   "words": 39,
+   "changed": 0
+  },
+  {
+   "old": "3.38.13",
+   "old_title": "importance property",
+   "new": "5.38.13",
+   "title": "`importance` Property",
+   "words": 149,
+   "changed": 0
+  },
+  {
+   "old": "3.38.14",
+   "old_title": "taxa property",
+   "new": "5.38.14",
+   "title": "`taxa` Property",
+   "words": 272,
+   "changed": 4
+  },
+  {
+   "old": "3.39",
+   "old_title": "graph object",
+   "new": "5.39",
+   "title": "`graph` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.39.1",
+   "old_title": "General",
+   "new": "5.39.1",
+   "title": "General",
+   "words": 72,
+   "changed": 0
+  },
+  {
+   "old": "3.39.2",
+   "old_title": "description property",
+   "new": "5.39.2",
+   "title": "`description` Property",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.39.3",
+   "old_title": "nodes property",
+   "new": "5.39.3",
+   "title": "`nodes` Property",
+   "words": 34,
+   "changed": 0
+  },
+  {
+   "old": "3.39.4",
+   "old_title": "edges property",
+   "new": "5.39.4",
+   "title": "`edges` Property",
+   "words": 34,
+   "changed": 0
+  },
+  {
+   "old": "3.40",
+   "old_title": "node object",
+   "new": "5.40",
+   "title": "`node` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.40.1",
+   "old_title": "General",
+   "new": "5.40.1",
+   "title": "General",
+   "words": 25,
+   "changed": 0
+  },
+  {
+   "old": "3.40.2",
+   "old_title": "id property",
+   "new": "5.40.2",
+   "title": "`id` Property",
+   "words": 93,
+   "changed": 1
+  },
+  {
+   "old": "3.40.3",
+   "old_title": "label property",
+   "new": "5.40.3",
+   "title": "`label` Property",
+   "words": 26,
+   "changed": 0
+  },
+  {
+   "old": "3.40.4",
+   "old_title": "location property",
+   "new": "5.40.4",
+   "title": "`location` Property",
+   "words": 26,
+   "changed": 0
+  },
+  {
+   "old": "3.40.5",
+   "old_title": "children property",
+   "new": "5.40.5",
+   "title": "`children` Property",
+   "words": 46,
+   "changed": 0
+  },
+  {
+   "old": "3.41",
+   "old_title": "edge object",
+   "new": "5.41",
+   "title": "`edge` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.41.1",
+   "old_title": "General",
+   "new": "5.41.1",
+   "title": "General",
+   "words": 14,
+   "changed": 0
+  },
+  {
+   "old": "3.41.2",
+   "old_title": "id property",
+   "new": "5.41.2",
+   "title": "`id` Property",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.41.3",
+   "old_title": "label property",
+   "new": "5.41.3",
+   "title": "`label` Property",
+   "words": 26,
+   "changed": 0
+  },
+  {
+   "old": "3.41.4",
+   "old_title": "sourceNodeId property",
+   "new": "5.41.4",
+   "title": "`sourceNodeId` Property",
+   "words": 128,
+   "changed": 1
+  },
+  {
+   "old": "3.41.5",
+   "old_title": "targetNodeId property",
+   "new": "5.41.5",
+   "title": "`targetNodeId` Property",
+   "words": 54,
+   "changed": 0
+  },
+  {
+   "old": "3.42",
+   "old_title": "graphTraversal object",
+   "new": "5.42",
+   "title": "`graphTraversal` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.42.1",
+   "old_title": "General",
+   "new": "5.42.1",
+   "title": "General",
+   "words": 40,
+   "changed": 0
+  },
+  {
+   "old": "3.42.2",
+   "old_title": "Constraints",
+   "new": "5.42.2",
+   "title": "Constraints",
+   "words": 19,
+   "changed": 0
+  },
+  {
+   "old": "3.42.3",
+   "old_title": "resultGraphIndex property",
+   "new": "5.42.3",
+   "title": "`resultGraphIndex` Property",
+   "words": 45,
+   "changed": 0
+  },
+  {
+   "old": "3.42.4",
+   "old_title": "runGraphIndex property",
+   "new": "5.42.4",
+   "title": "`runGraphIndex` Property",
+   "words": 45,
+   "changed": 0
+  },
+  {
+   "old": "3.42.5",
+   "old_title": "description property",
+   "new": "5.42.5",
+   "title": "`description` Property",
+   "words": 23,
+   "changed": 0
+  },
+  {
+   "old": "3.42.6",
+   "old_title": "initialState property",
+   "new": "5.42.6",
+   "title": "`initialState` Property",
+   "words": 111,
+   "changed": 0
+  },
+  {
+   "old": "3.42.7",
+   "old_title": "immutableState property",
+   "new": "5.42.7",
+   "title": "`immutableState` Property",
+   "words": 68,
+   "changed": 1
+  },
+  {
+   "old": "3.42.8",
+   "old_title": "edgeTraversals property",
+   "new": "5.42.8",
+   "title": "`edgeTraversals` Property",
+   "words": 309,
+   "changed": 1
+  },
+  {
+   "old": "3.43",
+   "old_title": "edgeTraversal object",
+   "new": "5.43",
+   "title": "`edgeTraversal` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.43.1",
+   "old_title": "General",
+   "new": "5.43.1",
+   "title": "General",
+   "words": 14,
+   "changed": 0
+  },
+  {
+   "old": "3.43.2",
+   "old_title": "edgeId property",
+   "new": "5.43.2",
+   "title": "`edgeId` Property",
+   "words": 57,
+   "changed": 0
+  },
+  {
+   "old": "3.43.3",
+   "old_title": "message property",
+   "new": "5.43.3",
+   "title": "`message` Property",
+   "words": 32,
+   "changed": 0
+  },
+  {
+   "old": "3.43.4",
+   "old_title": "finalState property",
+   "new": "5.43.4",
+   "title": "`finalState` Property",
+   "words": 118,
+   "changed": 0
+  },
+  {
+   "old": "3.43.5",
+   "old_title": "stepOverEdgeCount property",
+   "new": "5.43.5",
+   "title": "`stepOverEdgeCount` Property",
+   "words": 488,
+   "changed": 1
+  },
+  {
+   "old": "3.44",
+   "old_title": "stack object",
+   "new": "5.44",
+   "title": "`stack` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.44.1",
+   "old_title": "General",
+   "new": "5.44.1",
+   "title": "General",
+   "words": 28,
+   "changed": 0
+  },
+  {
+   "old": "3.44.2",
+   "old_title": "message property",
+   "new": "5.44.2",
+   "title": "`message` Property",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.44.3",
+   "old_title": "frames property",
+   "new": "5.44.3",
+   "title": "`frames` Property",
+   "words": 151,
+   "changed": 0
+  },
+  {
+   "old": "3.45",
+   "old_title": "stackFrame object",
+   "new": "5.45",
+   "title": "`stackFrame` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.45.1",
+   "old_title": "General",
+   "new": "5.45.1",
+   "title": "General",
+   "words": 15,
+   "changed": 0
+  },
+  {
+   "old": "3.45.2",
+   "old_title": "location property",
+   "new": "5.45.2",
+   "title": "`location` Property",
+   "words": 74,
+   "changed": 0
+  },
+  {
+   "old": "3.45.3",
+   "old_title": "module property",
+   "new": "5.45.3",
+   "title": "`module` Property",
+   "words": 30,
+   "changed": 0
+  },
+  {
+   "old": "3.45.4",
+   "old_title": "threadId property",
+   "new": "5.45.4",
+   "title": "`threadId` Property",
+   "words": 31,
+   "changed": 0
+  },
+  {
+   "old": "3.45.5",
+   "old_title": "parameters property",
+   "new": "5.45.5",
+   "title": "`parameters` Property",
+   "words": 31,
+   "changed": 0
+  },
+  {
+   "old": "3.46",
+   "old_title": "webRequest object",
+   "new": "5.46",
+   "title": "`webRequest` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.46.1",
+   "old_title": "General",
+   "new": "5.46.1",
+   "title": "General",
+   "words": 62,
+   "changed": 0
+  },
+  {
+   "old": "3.46.2",
+   "old_title": "index property",
+   "new": "5.46.2",
+   "title": "`index` Property",
+   "words": 215,
+   "changed": 0
+  },
+  {
+   "old": "3.46.3",
+   "old_title": "protocol property",
+   "new": "5.46.3",
+   "title": "`protocol` Property",
+   "words": 34,
+   "changed": 0
+  },
+  {
+   "old": "3.46.4",
+   "old_title": "version property",
+   "new": "5.46.4",
+   "title": "`version` Property",
+   "words": 36,
+   "changed": 0
+  },
+  {
+   "old": "3.46.5",
+   "old_title": "target property",
+   "new": "5.46.5",
+   "title": "`target` Property",
+   "words": 40,
+   "changed": 0
+  },
+  {
+   "old": "3.46.6",
+   "old_title": "method property",
+   "new": "5.46.6",
+   "title": "`method` Property",
+   "words": 55,
+   "changed": 0
+  },
+  {
+   "old": "3.46.7",
+   "old_title": "headers property",
+   "new": "5.46.7",
+   "title": "`headers` Property",
+   "words": 47,
+   "changed": 0
+  },
+  {
+   "old": "3.46.8",
+   "old_title": "parameters property",
+   "new": "5.46.8",
+   "title": "`parameters` Property",
+   "words": 84,
+   "changed": 0
+  },
+  {
+   "old": "3.46.9",
+   "old_title": "body property",
+   "new": "5.46.9",
+   "title": "`body` Property",
+   "words": 165,
+   "changed": 0
+  },
+  {
+   "old": "3.47",
+   "old_title": "webResponse object",
+   "new": "5.47",
+   "title": "`webResponse` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.47.1",
+   "old_title": "General",
+   "new": "5.47.1",
+   "title": "General",
+   "words": 63,
+   "changed": 0
+  },
+  {
+   "old": "3.47.2",
+   "old_title": "index property",
+   "new": "5.47.2",
+   "title": "`index` Property",
+   "words": 215,
+   "changed": 0
+  },
+  {
+   "old": "3.47.3",
+   "old_title": "protocol property",
+   "new": "5.47.3",
+   "title": "`protocol` Property",
+   "words": 34,
+   "changed": 0
+  },
+  {
+   "old": "3.47.4",
+   "old_title": "version property",
+   "new": "5.47.4",
+   "title": "`version` Property",
+   "words": 36,
+   "changed": 0
+  },
+  {
+   "old": "3.47.5",
+   "old_title": "statusCode property",
+   "new": "5.47.5",
+   "title": "`statusCode` Property",
+   "words": 34,
+   "changed": 0
+  },
+  {
+   "old": "3.47.6",
+   "old_title": "reasonPhrase property",
+   "new": "5.47.6",
+   "title": "`reasonPhrase` Property",
+   "words": 56,
+   "changed": 0
+  },
+  {
+   "old": "3.47.7",
+   "old_title": "headers property",
+   "new": "5.47.7",
+   "title": "`headers` Property",
+   "words": 47,
+   "changed": 0
+  },
+  {
+   "old": "3.47.8",
+   "old_title": "body property",
+   "new": "5.47.8",
+   "title": "`body` Property",
+   "words": 165,
+   "changed": 0
+  },
+  {
+   "old": "3.47.9",
+   "old_title": "noResponseReceived property",
+   "new": "5.47.9",
+   "title": "`noResponseReceived` Property",
+   "words": 91,
+   "changed": 0
+  },
+  {
+   "old": "3.48",
+   "old_title": "resultProvenance object",
+   "new": "5.48",
+   "title": "`resultProvenance` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.48.1",
+   "old_title": "General",
+   "new": "5.48.1",
+   "title": "General",
+   "words": 122,
+   "changed": 0
+  },
+  {
+   "old": "3.48.2",
+   "old_title": "firstDetectionTimeUtc property",
+   "new": "5.48.2",
+   "title": "`firstDetectionTimeUtc` Property",
+   "words": 88,
+   "changed": 0
+  },
+  {
+   "old": "3.48.3",
+   "old_title": "lastDetectionTimeUtc property",
+   "new": "5.48.3",
+   "title": "`lastDetectionTimeUtc` Property",
+   "words": 143,
+   "changed": 0
+  },
+  {
+   "old": "3.48.4",
+   "old_title": "firstDetectionRunGuid property",
+   "new": "5.48.4",
+   "title": "`firstDetectionRunGuid` Property",
+   "words": 46,
+   "changed": 0
+  },
+  {
+   "old": "3.48.5",
+   "old_title": "lastDetectionRunGuid property",
+   "new": "5.48.5",
+   "title": "`lastDetectionRunGuid` Property",
+   "words": 47,
+   "changed": 0
+  },
+  {
+   "old": "3.48.6",
+   "old_title": "invocationIndex property",
+   "new": "5.48.6",
+   "title": "`invocationIndex` Property",
+   "words": 132,
+   "changed": 0
+  },
+  {
+   "old": "3.48.7",
+   "old_title": "conversionSources property",
+   "new": "5.48.7",
+   "title": "`conversionSources` Property",
+   "words": 313,
+   "changed": 7
+  },
+  {
+   "old": "3.49",
+   "old_title": "reportingDescriptor object",
+   "new": "5.49",
+   "title": "`reportingDescriptor` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.49.1",
+   "old_title": "General",
+   "new": "5.49.1",
+   "title": "General",
+   "words": 101,
+   "changed": 0
+  },
+  {
+   "old": "3.49.2",
+   "old_title": "Constraints",
+   "new": "5.49.2",
+   "title": "Constraints",
+   "words": 19,
+   "changed": 0
+  },
+  {
+   "old": "3.49.3",
+   "old_title": "id property",
+   "new": "5.49.3",
+   "title": "`id` Property",
+   "words": 262,
+   "changed": 0
+  },
+  {
+   "old": "3.49.4",
+   "old_title": "deprecatedIds property",
+   "new": "5.49.4",
+   "title": "`deprecatedIds` Property",
+   "words": 426,
+   "changed": 2
+  },
+  {
+   "old": "3.49.5",
+   "old_title": "guid property",
+   "new": "5.49.5",
+   "title": "`guid` Property",
+   "words": 23,
+   "changed": 0
+  },
+  {
+   "old": "3.49.6",
+   "old_title": "deprecatedGuids property",
+   "new": "5.49.6",
+   "title": "`deprecatedGuids` Property",
+   "words": 52,
+   "changed": 0
+  },
+  {
+   "old": "3.49.7",
+   "old_title": "name property",
+   "new": "5.49.7",
+   "title": "`name` Property",
+   "words": 88,
+   "changed": 2
+  },
+  {
+   "old": "3.49.8",
+   "old_title": "deprecatedNames property",
+   "new": "5.49.8",
+   "title": "`deprecatedNames` Property",
+   "words": 67,
+   "changed": 0
+  },
+  {
+   "old": "3.49.9",
+   "old_title": "shortDescription property",
+   "new": "5.49.9",
+   "title": "`shortDescription` Property",
+   "words": 65,
+   "changed": 1
+  },
+  {
+   "old": "3.49.10",
+   "old_title": "fullDescription property",
+   "new": "5.49.10",
+   "title": "`fullDescription` Property",
+   "words": 171,
+   "changed": 0
+  },
+  {
+   "old": "3.49.11",
+   "old_title": "messageStrings property",
+   "new": "5.49.11",
+   "title": "`messageStrings` Property",
+   "words": 289,
+   "changed": 1
+  },
+  {
+   "old": "3.49.12",
+   "old_title": "helpUri property",
+   "new": "5.49.12",
+   "title": "`helpUri` Property",
+   "words": 65,
+   "changed": 0
+  },
+  {
+   "old": "3.49.13",
+   "old_title": "help property",
+   "new": "5.49.13",
+   "title": "`help` Property",
+   "words": 66,
+   "changed": 0
+  },
+  {
+   "old": "3.49.14",
+   "old_title": "defaultConfiguration property",
+   "new": "5.49.14",
+   "title": "`defaultConfiguration` Property",
+   "words": 78,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "5.49.15",
+   "title": "`precision` Property",
+   "words": 200,
+   "changed": 200
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "5.49.16",
+   "title": "`securitySeverity` Property",
+   "words": 232,
+   "changed": 232
+  },
+  {
+   "old": "3.49.15",
+   "old_title": "relationships property",
+   "new": "5.49.17",
+   "title": "`relationships` Property",
+   "words": 73,
+   "changed": 0
+  },
+  {
+   "old": "3.50",
+   "old_title": "reportingConfiguration object",
+   "new": "5.50",
+   "title": "`reportingConfiguration` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.50.1",
+   "old_title": "General",
+   "new": "5.50.1",
+   "title": "General",
+   "words": 95,
+   "changed": 0
+  },
+  {
+   "old": "3.50.2",
+   "old_title": "enabled property",
+   "new": "5.50.2",
+   "title": "`enabled` Property",
+   "words": 60,
+   "changed": 0
+  },
+  {
+   "old": "3.50.3",
+   "old_title": "level property",
+   "new": "5.50.3",
+   "title": "`level` Property",
+   "words": 198,
+   "changed": 0
+  },
+  {
+   "old": "3.50.4",
+   "old_title": "rank property",
+   "new": "5.50.4",
+   "title": "`rank` Property",
+   "words": 113,
+   "changed": 0
+  },
+  {
+   "old": "3.50.5",
+   "old_title": "parameters property",
+   "new": "5.50.5",
+   "title": "`parameters` Property",
+   "words": 105,
+   "changed": 1
+  },
+  {
+   "old": "3.51",
+   "old_title": "configurationOverride object",
+   "new": "5.51",
+   "title": "`configurationOverride` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.51.1",
+   "old_title": "General",
+   "new": "5.51.1",
+   "title": "General",
+   "words": 195,
+   "changed": 1
+  },
+  {
+   "old": "3.51.2",
+   "old_title": "descriptor property",
+   "new": "5.51.2",
+   "title": "`descriptor` Property",
+   "words": 39,
+   "changed": 0
+  },
+  {
+   "old": "3.51.3",
+   "old_title": "configuration property",
+   "new": "5.51.3",
+   "title": "`configuration` Property",
+   "words": 45,
+   "changed": 0
+  },
+  {
+   "old": "3.52",
+   "old_title": "reportingDescriptorReference object",
+   "new": "5.52",
+   "title": "`reportingDescriptorReference` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.52.1",
+   "old_title": "General",
+   "new": "5.52.1",
+   "title": "General",
+   "words": 180,
+   "changed": 3
+  },
+  {
+   "old": "3.52.2",
+   "old_title": "Constraints",
+   "new": "5.52.2",
+   "title": "Constraints",
+   "words": 34,
+   "changed": 0
+  },
+  {
+   "old": "3.52.3",
+   "old_title": "reportingDescriptor lookup",
+   "new": "5.52.3",
+   "title": "Reportingdescriptor Lookup",
+   "words": 104,
+   "changed": 8
+  },
+  {
+   "old": "3.52.4",
+   "old_title": "id property",
+   "new": "5.52.4",
+   "title": "`id` Property",
+   "words": 277,
+   "changed": 4
+  },
+  {
+   "old": "3.52.5",
+   "old_title": "index property",
+   "new": "5.52.5",
+   "title": "`index` Property",
+   "words": 161,
+   "changed": 1
+  },
+  {
+   "old": "3.52.6",
+   "old_title": "guid property",
+   "new": "5.52.6",
+   "title": "`guid` Property",
+   "words": 24,
+   "changed": 0
+  },
+  {
+   "old": "3.52.7",
+   "old_title": "toolComponent property",
+   "new": "5.52.7",
+   "title": "`toolComponent` Property",
+   "words": 36,
+   "changed": 0
+  },
+  {
+   "old": "3.53",
+   "old_title": "reportingDescriptorRelationship object",
+   "new": "5.53",
+   "title": "`reportingDescriptorRelationship` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.53.1",
+   "old_title": "General",
+   "new": "5.53.1",
+   "title": "General",
+   "words": 261,
+   "changed": 5
+  },
+  {
+   "old": "3.53.2",
+   "old_title": "target property",
+   "new": "5.53.2",
+   "title": "`target` Property",
+   "words": 21,
+   "changed": 0
+  },
+  {
+   "old": "3.53.3",
+   "old_title": "kinds property",
+   "new": "5.53.3",
+   "title": "`kinds` Property",
+   "words": 353,
+   "changed": 0
+  },
+  {
+   "old": "3.53.4",
+   "old_title": "description property",
+   "new": "5.53.4",
+   "title": "`description` Property",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.54",
+   "old_title": "toolComponentReference object",
+   "new": "5.54",
+   "title": "`toolComponentReference` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.54.1",
+   "old_title": "General",
+   "new": "5.54.1",
+   "title": "General",
+   "words": 34,
+   "changed": 0
+  },
+  {
+   "old": "3.54.2",
+   "old_title": "toolComponent lookup",
+   "new": "5.54.2",
+   "title": "Toolcomponent Lookup",
+   "words": 64,
+   "changed": 0
+  },
+  {
+   "old": "3.54.3",
+   "old_title": "name property",
+   "new": "5.54.3",
+   "title": "`name` Property",
+   "words": 46,
+   "changed": 0
+  },
+  {
+   "old": "3.54.4",
+   "old_title": "index property",
+   "new": "5.54.4",
+   "title": "`index` Property",
+   "words": 36,
+   "changed": 0
+  },
+  {
+   "old": "3.54.5",
+   "old_title": "guid property",
+   "new": "5.54.5",
+   "title": "`guid` Property",
+   "words": 24,
+   "changed": 0
+  },
+  {
+   "old": "3.55",
+   "old_title": "fix object",
+   "new": "5.55",
+   "title": "`fix` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.55.1",
+   "old_title": "General",
+   "new": "5.55.1",
+   "title": "General",
+   "words": 77,
+   "changed": 1
+  },
+  {
+   "old": "3.55.2",
+   "old_title": "description property",
+   "new": "5.55.2",
+   "title": "`description` Property",
+   "words": 59,
+   "changed": 1
+  },
+  {
+   "old": "3.55.3",
+   "old_title": "artifactChanges property",
+   "new": "5.55.3",
+   "title": "`artifactChanges` Property",
+   "words": 264,
+   "changed": 2
+  },
+  {
+   "old": "3.56",
+   "old_title": "artifactChange object",
+   "new": "5.56",
+   "title": "`artifactChange` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.56.1",
+   "old_title": "General",
+   "new": "5.56.1",
+   "title": "General",
+   "words": 45,
+   "changed": 1
+  },
+  {
+   "old": "3.56.2",
+   "old_title": "artifactLocation property",
+   "new": "5.56.2",
+   "title": "`artifactLocation` Property",
+   "words": 25,
+   "changed": 0
+  },
+  {
+   "old": "3.56.3",
+   "old_title": "replacements property",
+   "new": "5.56.3",
+   "title": "`replacements` Property",
+   "words": 44,
+   "changed": 0
+  },
+  {
+   "old": "3.57",
+   "old_title": "replacement object",
+   "new": "5.57",
+   "title": "`replacement` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.57.1",
+   "old_title": "General",
+   "new": "5.57.1",
+   "title": "General",
+   "words": 448,
+   "changed": 2
+  },
+  {
+   "old": "3.57.2",
+   "old_title": "Constraints",
+   "new": "5.57.2",
+   "title": "Constraints",
+   "words": 111,
+   "changed": 0
+  },
+  {
+   "old": "3.57.3",
+   "old_title": "deletedRegion property",
+   "new": "5.57.3",
+   "title": "`deletedRegion` Property",
+   "words": 52,
+   "changed": 0
+  },
+  {
+   "old": "3.57.4",
+   "old_title": "insertedContent property",
+   "new": "5.57.4",
+   "title": "`insertedContent` Property",
+   "words": 132,
+   "changed": 0
+  },
+  {
+   "old": "3.58",
+   "old_title": "notification object",
+   "new": "5.58",
+   "title": "`notification` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.58.1",
+   "old_title": "General",
+   "new": "5.58.1",
+   "title": "General",
+   "words": 54,
+   "changed": 0
+  },
+  {
+   "old": "3.58.2",
+   "old_title": "descriptor property",
+   "new": "5.58.2",
+   "title": "`descriptor` Property",
+   "words": 79,
+   "changed": 0
+  },
+  {
+   "old": "3.58.3",
+   "old_title": "associatedRule property",
+   "new": "5.58.3",
+   "title": "`associatedRule` Property",
+   "words": 141,
+   "changed": 1
+  },
+  {
+   "old": "3.58.4",
+   "old_title": "locations property",
+   "new": "5.58.4",
+   "title": "`locations` Property",
+   "words": 55,
+   "changed": 10
+  },
+  {
+   "old": "3.58.5",
+   "old_title": "message property",
+   "new": "5.58.5",
+   "title": "`message` Property",
+   "words": 56,
+   "changed": 0
+  },
+  {
+   "old": "3.58.6",
+   "old_title": "level property",
+   "new": "5.58.6",
+   "title": "`level` Property",
+   "words": 231,
+   "changed": 0
+  },
+  {
+   "old": "3.58.7",
+   "old_title": "threadId property",
+   "new": "5.58.7",
+   "title": "`threadId` Property",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.58.8",
+   "old_title": "timeUtc property",
+   "new": "5.58.8",
+   "title": "`timeUtc` Property",
+   "words": 34,
+   "changed": 0
+  },
+  {
+   "old": "3.58.9",
+   "old_title": "exception property",
+   "new": "5.58.9",
+   "title": "`exception` Property",
+   "words": 45,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "5.58.10",
+   "title": "`relatedLocations` Property",
+   "words": 85,
+   "changed": 85
+  },
+  {
+   "old": "3.59",
+   "old_title": "exception object",
+   "new": "5.59",
+   "title": "`exception` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "3.59.1",
+   "old_title": "General",
+   "new": "5.59.1",
+   "title": "General",
+   "words": 22,
+   "changed": 0
+  },
+  {
+   "old": "3.59.2",
+   "old_title": "kind property",
+   "new": "5.59.2",
+   "title": "`kind` Property",
+   "words": 91,
+   "changed": 0
+  },
+  {
+   "old": "3.59.3",
+   "old_title": "message property",
+   "new": "5.59.3",
+   "title": "`message` Property",
+   "words": 88,
+   "changed": 0
+  },
+  {
+   "old": "3.59.4",
+   "old_title": "stack property",
+   "new": "5.59.4",
+   "title": "`stack` Property",
+   "words": 29,
+   "changed": 0
+  },
+  {
+   "old": "3.59.5",
+   "old_title": "innerExceptions property",
+   "new": "5.59.5",
+   "title": "`innerExceptions` Property",
+   "words": 65,
+   "changed": 0
+  },
+  {
+   "old": "4",
+   "old_title": "External property file format",
+   "new": "6",
+   "title": "External property file format",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "4.1",
+   "old_title": "General",
+   "new": "6.1",
+   "title": "General",
+   "words": 95,
+   "changed": 0
+  },
+  {
+   "old": "4.2",
+   "old_title": "External property file naming convention",
+   "new": "6.2",
+   "title": "External Property File Naming Convention",
+   "words": 30,
+   "changed": 0
+  },
+  {
+   "old": "4.3",
+   "old_title": "externalProperties object",
+   "new": "6.3",
+   "title": "`externalProperties` Object",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "4.3.1",
+   "old_title": "General",
+   "new": "6.3.1",
+   "title": "General",
+   "words": 106,
+   "changed": 2
+  },
+  {
+   "old": "4.3.2",
+   "old_title": "$schema property",
+   "new": "6.3.2",
+   "title": "`$schema` Property",
+   "words": 150,
+   "changed": 1
+  },
+  {
+   "old": "4.3.3",
+   "old_title": "version property",
+   "new": "6.3.3",
+   "title": "`version` Property",
+   "words": 149,
+   "changed": 0
+  },
+  {
+   "old": "4.3.4",
+   "old_title": "guid property",
+   "new": "6.3.4",
+   "title": "`guid` Property",
+   "words": 45,
+   "changed": 0
+  },
+  {
+   "old": "4.3.5",
+   "old_title": "runGuid property",
+   "new": "6.3.5",
+   "title": "`runGuid` Property",
+   "words": 83,
+   "changed": 0
+  },
+  {
+   "old": "4.3.6",
+   "old_title": "The property value properties",
+   "new": "6.3.6",
+   "title": "The Property Value Properties",
+   "words": 100,
+   "changed": 0
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "7",
+   "title": "Safety, Security and Data Protection",
+   "words": 756,
+   "changed": 756
+  },
+  {
+   "old": "5",
+   "old_title": "Conformance",
+   "new": "8",
+   "title": "Conformance",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "5.1",
+   "old_title": "Conformance targets",
+   "new": "8.1",
+   "title": "Conformance Targets",
+   "words": 282,
+   "changed": 2
+  },
+  {
+   "old": "5.2",
+   "old_title": "Conformance Clause 1: SARIF log file",
+   "new": "8.2",
+   "title": "Conformance Clause 1: SARIF Log File",
+   "words": 21,
+   "changed": 1
+  },
+  {
+   "old": "5.3",
+   "old_title": "Conformance Clause 2: SARIF producer",
+   "new": "8.3",
+   "title": "Conformance Clause 2: SARIF Producer",
+   "words": 38,
+   "changed": 2
+  },
+  {
+   "old": "5.4",
+   "old_title": "Conformance Clause 3: Direct producer",
+   "new": "8.4",
+   "title": "Conformance Clause 3: Direct Producer",
+   "words": 59,
+   "changed": 3
+  },
+  {
+   "old": "5.5",
+   "old_title": "Conformance Clause 4: Converter",
+   "new": "8.5",
+   "title": "Conformance Clause 4: Converter",
+   "words": 53,
+   "changed": 3
+  },
+  {
+   "old": "5.6",
+   "old_title": "Conformance Clause 5: SARIF post-processor",
+   "new": "8.6",
+   "title": "Conformance Clause 5: SARIF Post-Processor",
+   "words": 39,
+   "changed": 1
+  },
+  {
+   "old": "5.7",
+   "old_title": "Conformance Clause 6: SARIF consumer",
+   "new": "8.7",
+   "title": "Conformance Clause 6: SARIF Consumer",
+   "words": 39,
+   "changed": 2
+  },
+  {
+   "old": "5.8",
+   "old_title": "Conformance Clause 7: Viewer",
+   "new": "8.8",
+   "title": "Conformance Clause 7: Viewer",
+   "words": 30,
+   "changed": 1
+  },
+  {
+   "old": "5.9",
+   "old_title": "Conformance Clause 8: Result management system",
+   "new": "8.9",
+   "title": "Conformance Clause 8: Result Management System",
+   "words": 45,
+   "changed": 1
+  },
+  {
+   "old": "5.10",
+   "old_title": "Conformance Clause 9: Engineering system",
+   "new": "8.10",
+   "title": "Conformance Clause 9: Engineering System",
+   "words": 36,
+   "changed": 12
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "Annex A",
+   "title": "License, Document Status and Notices",
+   "words": 9,
+   "changed": 9
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "A.1",
+   "title": "Document Status",
+   "words": 163,
+   "changed": 163
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "A.2",
+   "title": "License and Notices",
+   "words": 773,
+   "changed": 773
+  },
+  {
+   "old": "",
+   "old_title": "",
+   "new": "Annex B",
+   "title": "References",
+   "words": 89,
+   "changed": 89
+  },
+  {
+   "old": "1.3",
+   "old_title": "Normative References",
+   "new": "B.1",
+   "title": "Normative References",
+   "words": 490,
+   "changed": 33
+  },
+  {
+   "old": "1.4",
+   "old_title": "Non-Normative References",
+   "new": "B.2",
+   "title": "Informative References",
+   "words": 142,
+   "changed": 28
+  },
+  {
+   "old": "Appendix B",
+   "old_title": "(Normative) Use of fingerprints by result management systems",
+   "new": "Annex C",
+   "title": "Use of Fingerprints by Result Management Systems",
+   "words": 591,
+   "changed": 12
+  },
+  {
+   "old": "Appendix D",
+   "old_title": "(Normative) Production of SARIF by converters",
+   "new": "Annex D",
+   "title": "Production of SARIF by Converters",
+   "words": 432,
+   "changed": 0
+  },
+  {
+   "old": "Appendix A",
+   "old_title": "(Informative) Acknowledgments",
+   "new": "Appendix 1",
+   "title": "Acknowledgments",
+   "words": 332,
+   "changed": 182
+  },
+  {
+   "old": "Appendix L",
+   "old_title": "(Informative) Revision History",
+   "new": "Appendix 2",
+   "title": "Revision History",
+   "words": 905,
+   "changed": 903
+  },
+  {
+   "old": "Appendix C",
+   "old_title": "(Informative) Use of SARIF by log file viewers",
+   "new": "Appendix 3",
+   "title": "Use of SARIF by Log File Viewers",
+   "words": 246,
+   "changed": 0
+  },
+  {
+   "old": "Appendix E",
+   "old_title": "(Informative) Locating rule and notification metadata",
+   "new": "Appendix 4",
+   "title": "Locating Rule and Notification Metadata",
+   "words": 266,
+   "changed": 0
+  },
+  {
+   "old": "Appendix F",
+   "old_title": "(Informative) Producing deterministic SARIF log files",
+   "new": "Appendix 5",
+   "title": "Producing Deterministic SARIF Log Files",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "F.1",
+   "old_title": "General",
+   "new": "Appendix 5.1",
+   "title": "General",
+   "words": 226,
+   "changed": 0
+  },
+  {
+   "old": "F.2",
+   "old_title": "Non-deterministic file format elements",
+   "new": "Appendix 5.2",
+   "title": "Non-Deterministic File Format Elements",
+   "words": 303,
+   "changed": 0
+  },
+  {
+   "old": "F.3",
+   "old_title": "Array and dictionary element ordering",
+   "new": "Appendix 5.3",
+   "title": "Array and Dictionary Element Ordering",
+   "words": 177,
+   "changed": 0
+  },
+  {
+   "old": "F.4",
+   "old_title": "Absolute paths",
+   "new": "Appendix 5.4",
+   "title": "Absolute Paths",
+   "words": 84,
+   "changed": 0
+  },
+  {
+   "old": "F.5",
+   "old_title": "Inherently non-deterministic tools",
+   "new": "Appendix 5.5",
+   "title": "Inherently Non-Deterministic Tools",
+   "words": 65,
+   "changed": 0
+  },
+  {
+   "old": "F.6",
+   "old_title": "Compensating for non-deterministic output",
+   "new": "Appendix 5.6",
+   "title": "Compensating for Non-Deterministic Output",
+   "words": 123,
+   "changed": 0
+  },
+  {
+   "old": "F.7",
+   "old_title": "Interaction between determinism and baselining",
+   "new": "Appendix 5.7",
+   "title": "Interaction Between Determinism and Baselining",
+   "words": 469,
+   "changed": 0
+  },
+  {
+   "old": "Appendix G",
+   "old_title": "(Informative) Guidance on fixes",
+   "new": "Appendix 6",
+   "title": "Guidance on Fixes",
+   "words": 352,
+   "changed": 0
+  },
+  {
+   "old": "Appendix H",
+   "old_title": "(Informative) Diagnosing results in generated files",
+   "new": "Appendix 7",
+   "title": "Diagnosing Results in Generated Files",
+   "words": 664,
+   "changed": 8
+  },
+  {
+   "old": "Appendix I",
+   "old_title": "(Informative) Detecting incomplete result sets",
+   "new": "Appendix 8",
+   "title": "Detecting Incomplete Result Sets",
+   "words": 165,
+   "changed": 0
+  },
+  {
+   "old": "Appendix J",
+   "old_title": "(Informative) Sample sourceLanguage values",
+   "new": "Appendix 9",
+   "title": "Sample `sourceLanguage` Values",
+   "words": 143,
+   "changed": 5
+  },
+  {
+   "old": "Appendix K",
+   "old_title": "(Informative) Examples",
+   "new": "Appendix 10",
+   "title": "Examples",
+   "words": 19,
+   "changed": 0
+  },
+  {
+   "old": "K.1",
+   "old_title": "Minimal valid SARIF log file",
+   "new": "Appendix 10.1",
+   "title": "Minimal Valid SARIF Log File",
+   "words": 70,
+   "changed": 0
+  },
+  {
+   "old": "K.2",
+   "old_title": "Minimal recommended SARIF log file with source information",
+   "new": "Appendix 10.2",
+   "title": "Minimal Recommended SARIF Log File with Source Information",
+   "words": 258,
+   "changed": 2
+  },
+  {
+   "old": "K.3",
+   "old_title": "Minimal recommended SARIF log file without source information",
+   "new": "Appendix 10.3",
+   "title": "Minimal Recommended SARIF Log File without Source Information",
+   "words": 188,
+   "changed": 0
+  },
+  {
+   "old": "K.4",
+   "old_title": "Comprehensive SARIF file",
+   "new": "Appendix 10.4",
+   "title": "Comprehensive SARIF File",
+   "words": 1202,
+   "changed": 88
+  },
+  {
+   "old": "Appendix M",
+   "old_title": "(Non-Normative) MIME Types and File Name Extensions",
+   "new": "Appendix 11",
+   "title": "MIME Types and File Name Extensions",
+   "words": 64,
+   "changed": 30
+  },
+  {
+   "old": "1.1",
+   "old_title": "IPR Policy",
+   "new": "",
+   "title": "",
+   "words": 66,
+   "changed": 66
+  },
+  {
+   "old": "2",
+   "old_title": "Conventions",
+   "new": "",
+   "title": "",
+   "words": 0,
+   "changed": 0
+  },
+  {
+   "old": "2.1",
+   "old_title": "General",
+   "new": "",
+   "title": "",
+   "words": 8,
+   "changed": 8
+  }
+ ]
+}
